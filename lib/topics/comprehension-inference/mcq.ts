@@ -587,7 +587,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "retrieval-vs-inference",
         question:
-          'Read the extract:\n\n*"Although the observatory opens to tourists until midnight, Dr Nair arrives at 03:30 with a thermos of black tea, smiling only when the final shuttle bus disappears down the ridge."*\n\nWhat can a reader infer about Dr Nair’s relationship with her work environment?',
+          'Read the extract:\n\n*"Although the observatory opens to tourists until midnight, Dr Nair stays on until 03:30 with a thermos of black tea, smiling only when the final shuttle bus disappears down the ridge."*\n\nWhat can a reader infer about Dr Nair’s relationship with her work environment?',
         options: [
           "She dislikes drinking coffee and prefers morning tea.",
           "She wants the observatory closed to the public permanently.",
@@ -597,10 +597,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Look closely at when she finally smiles: 'only when the final shuttle bus disappears'.",
-          "Combine her 03:30 arrival with her relief at the tourists leaving.",
+          "Combine her stay until 03:30 with her relief at the tourists leaving.",
         ],
         explanation:
-          "Arriving hours before dawn and smiling 'only' once the last tourist shuttle leaves implies that she deeply values quiet solitude and feels constrained by daytime visitors.",
+          "Staying on until 03:30 and smiling 'only' once the last tourist shuttle leaves implies that she deeply values quiet solitude and feels constrained by the evening crowds.",
       },
       {
         id: "comprehension-inference-m2-q09",
@@ -1567,7 +1567,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "attitude-tone-bias",
         question:
-          'A college brochure trumpets that *"96% of Year 11 entrants achieved distinction in Outdoor Leadership"* and quotes three expedition captains, without disclosing that only 14 students chose that optional track or mentioning core exam pass rates.\n\nWhich bias fingerprint is most prominent?',
+          'A college brochure trumpets that *"96% of Year 11 entrants achieved distinction in Outdoor Leadership"* and quotes three expedition captains, without disclosing that only 25 students chose that optional track or mentioning core exam pass rates.\n\nWhich bias fingerprint is most prominent?',
         options: [
           "Sardonic understatement belittling student leadership awards",
           "Register shift dropping from formal prose into casual slang",
@@ -1577,10 +1577,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Ask the bias audit question: what crucial context and counter-figures are missing from this glowing percentage?",
-          "Look at the gap between '96%' and the hidden fact that only 14 pupils entered.",
+          "Look at the gap between '96%' and the hidden fact that only 25 pupils entered.",
         ],
         explanation:
-          "Spotlighting a flattering 96% figure while concealing the tiny sample size (14 pupils) and omitting overall academic results is classic selective omission. A common trap is trusting any impressive percentage automatically without asking whose data has been left out.",
+          "Spotlighting a flattering 96% figure while concealing the tiny sample size (25 pupils) and omitting overall academic results is classic selective omission. A common trap is trusting any impressive percentage automatically without asking whose data has been left out.",
       },
       {
         id: "comprehension-inference-m4-q15",
@@ -1640,7 +1640,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Recall the two possible effects of a cyclical ending in the guide: polished closure OR a stubbornly repeating cycle.",
-          "Notice that although the individual cyclist changes, the rain, traffic light, and waiting remain identical at 23:00.",
+          "Notice that although the individual cyclist changes, the traffic light and the waiting remain identical at 23:00.",
         ],
         explanation:
           "Echoing the opening scene seventeen hours later with a different rider under the same traffic light uses cyclical structure to evoke an endless, dehumanising grind rather than comforting closure. Students often assume every cyclical ending brings neat resolution, missing when it signals entrapment.",
@@ -2356,7 +2356,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "nonfiction-language-structure",
         question:
-          'Read this extract from a food-waste report:\n\n*"Every week, the city discards 450 tonnes of edible bakery surplus — enough loaves to fill nine double-decker buses parked bumper to bumper."*\n\nWhy does the writer add the bus comparison right after *"450 tonnes"*?',
+          'Read this extract from a food-waste report:\n\n*"Every week, the city discards 450 tonnes of edible bakery surplus — enough loaves to fill twenty double-decker buses parked bumper to bumper."*\n\nWhy does the writer add the bus comparison right after *"450 tonnes"*?',
         options: [
           "It translates an abstract tonnage figure into vivid everyday scale readers can picture.",
           "It shifts the report’s main topic away from bakery waste toward public bus routes.",
@@ -2365,11 +2365,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Ask yourself: can most readers instantly visualise what '450 tonnes' looks like compared with 'nine double-decker buses'?",
+          "Ask yourself: can most readers instantly visualise what '450 tonnes' looks like compared with 'twenty double-decker buses'?",
           "Look at how the dash pivots from abstract data into concrete visual imagery.",
         ],
         explanation:
-          "Large statistics like '450 tonnes' easily blur into abstract numbers; pivoting across the dash to 'nine double-decker buses' makes the colossal waste immediately visual and shocking. Treating the image literally — as if buses carry bread — misreads a deliberate rhetorical scale comparison.",
+          "Large statistics like '450 tonnes' easily blur into abstract numbers; pivoting across the dash to 'twenty double-decker buses' makes the colossal waste immediately visual and shocking. Treating the image literally — as if buses carry bread — misreads a deliberate rhetorical scale comparison.",
       },
       {
         id: "comprehension-inference-m6-q12",
@@ -2390,7 +2390,7 @@ export const mcqPapers: Paper[] = [
           "Check which option paraphrases every core point cleanly without copying phrasing verbatim.",
         ],
         explanation:
-          "Cutting the grandmother anecdote while paraphrasing punctuality, maths concentration, mood stability, and initial transport resistance captures every essential idea concisely in own words. Including the opening joke wastes summary space on decorative fluff, while copying verbatim drops both mood and transport points.",
+          "Cutting the grandmother anecdote while paraphrasing punctuality, maths concentration, mood stability, and initial transport resistance captures every essential idea concisely in own words. Including the opening joke wastes summary space on decorative fluff, while copying verbatim drops the maths, mood and transport points.",
       },
       {
         id: "comprehension-inference-m6-q13",
@@ -2403,7 +2403,7 @@ export const mcqPapers: Paper[] = [
           "Because 'sceptical' can only ever be applied to humorous travel memoirs.",
           "Because the writer expresses nostalgic fondness for historic stone fountains.",
           "Because the extract reports neutral water statistics without taking a side.",
-          "Because crisis depletion data and modal imperatives ('must retrofit') demand immediate action.",
+          "Because crisis depletion data and a forceful modal verb ('must retrofit') demand immediate action.",
         ],
         answerIndex: 3,
         hints: [
@@ -2491,7 +2491,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Compare the status and space given to the two sides: named experts (violinist, paediatrician) vs unnamed 'a few firms'.",
+          "Compare the status and space given to the two sides: specialist experts (violinist, paediatrician) vs unnamed 'a few firms'.",
           "Apply the Synonym Swap Test to the verb 'grumbling' (vs neutral 'noting' or 'raising concerns').",
         ],
         explanation:

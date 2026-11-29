@@ -158,7 +158,7 @@ export const practice: TopicPractice = {
         "Notice 'warm / worn' refuses tidy musical harmony.",
       ],
       solution: [
-        "Imperfect chimes such as *room/rim* and *warm/worn* are **half-rhyme** (also called *slant rhyme* or *pararhyme*), evoking subtle emotional discord.",
+        "Imperfect chimes such as *room/rim* and *warm/worn* are **half-rhyme** (also called *slant rhyme*; *room/rim*, which keeps the consonants but changes the vowel, is also a *pararhyme*), evoking subtle emotional discord.",
       ],
     },
     {
@@ -579,7 +579,7 @@ export const practice: TopicPractice = {
             "Articulate the big human idea about mortality, memory, or enduring legacy.",
           ],
           modelAnswer:
-            "Literally, the speaker holds an elderly grandfather's worn pocket or wrist watch up to their ear and listens to it still ticking. In lines 1–2, the tone is wistful and tender as physical wear ('cracked glass', 'worn smooth') registers ageing and loss. At the volta 'yet', however, the mood pivots to quiet comfort and reverent awe as 'steady seconds march straight on', conveying the deeper theme that human love and legacy endure steadily even after physical frailty or absence.",
+            "Literally, the speaker holds an elderly grandfather's worn wristwatch up to their ear and listens to it still ticking. In lines 1–2, the tone is wistful and tender as physical wear ('cracked glass', 'worn smooth') registers ageing and loss. At the volta 'yet', however, the mood pivots to quiet comfort and reverent awe as 'steady seconds march straight on', conveying the deeper theme that human love and legacy endure steadily even after physical frailty or absence.",
           markScheme: [
             {
               point: "Accurately states the literal situation (holding/listening to a grandfather's old ticking watch).",
@@ -1150,7 +1150,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "unseen-structure-form",
       question:
-        "Read this public-domain stanza from Wilfred Owen's *Futility* (1918), where soldiers move a dying comrade into the morning sun:\n\n*Move him into the sun —*\n*Gently its touch awoke him once,*\n*At home, whispering of fields half-sown.*\n*Always it woke him, even in France,*\n*Until this morning and this snow.*\n\nHow do the **half-rhymes** (*sun / sown*, *once / France*) and the **volta** (*'Until'*) collaborate here?",
+        "Read this public-domain stanza from Wilfred Owen's *Futility* (1918), where soldiers move a dead comrade into the morning sun:\n\n*Move him into the sun —*\n*Gently its touch awoke him once,*\n*At home, whispering of fields half-sown.*\n*Always it woke him, even in France,*\n*Until this morning and this snow.*\n\nHow do the **half-rhymes** (*sun / sown*, *once / France*) and the **volta** (*'Until'*) collaborate here?",
       options: [
         "Cheerful musical rhymes celebrate how quickly morning sunlight cures battlefield wounds",
         "Unsettled near-rhymes quietly foreshadow hope failing, shattering on the bleak volta 'Until this morning'",

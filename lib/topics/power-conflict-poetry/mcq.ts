@@ -248,7 +248,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Look at how brief and emotionless the phrasing is: just seven chilling words.",
+          "Look at how brief and emotionless the phrasing is: just eight chilling words.",
           "Notice what the Duke implies he ordered without ever stating it explicitly.",
         ],
         explanation:
@@ -1095,7 +1095,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Focus on the repeated internal *vowel* sound (`oh`) rather than initial consonants.",
-          "Notice how saying seven long `oh` sounds in one line physically slows your voice into a mournful groan.",
+          "Notice how saying eight long `oh` sounds in one line physically slows your voice into a mournful groan.",
         ],
         explanation:
           "Repeated internal vowel sounds define **assonance**; here the drawn-out long `o` sounds physically slow the tempo into a heavy, elegiac groan of grief.",
@@ -1350,7 +1350,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Compare the three blunt full stops in line 1 ('Wait. Hold... low. Do not breathe') with the smooth unpunctuated glide onto line 2.",
+          "Compare the two blunt full stops in line 1 ('Wait. Hold... low. Do not breathe') with the smooth unpunctuated glide onto line 2.",
           "Match the rhythm of each line to the hidden fugitives versus the moving search-boat.",
         ],
         explanation:

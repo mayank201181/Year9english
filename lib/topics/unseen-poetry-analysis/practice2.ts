@@ -133,7 +133,7 @@ export const morePapers: Paper[] = [
         guideRef: "unseen-structure-form",
         marks: 3,
         question:
-          "Read these unseen lines about learning to swim:\n\n*She kicked away from tile and shallow rail*\n*and reached through bright blue length without a pause —*\n*then felt the floor drop out beneath her heel.*\n\nExplain how **enjambment** and the **dash caesura** work together to enact confidence turning into sudden alarm. [3 marks]",
+          "Read these unseen lines about learning to swim:\n\n*She kicked away from tile and shallow rail*\n*and reached through bright blue length without a pause —*\n*then felt the floor drop out beneath her heel.*\n\nExplain how **enjambment** and the **line-end dash** work together to enact confidence turning into sudden alarm. [3 marks]",
         hints: [
           "Link the unpunctuated run-on across line 1 into line 2 ('rail / and reached') directly to smooth gliding momentum and fearless confidence.",
           "Show how the dash after 'pause —' abruptly ruptures that effortless glide right at the moment she reaches deep water.",
@@ -145,7 +145,7 @@ export const morePapers: Paper[] = [
             keywords: ["enjamb", "momentum", "glide", "forward", "confiden", "effortless", "spill"],
           },
           {
-            point: "Analyses the dash caesura ('pause —') snapping that momentum abruptly to enact sudden shock or alarm as depth opens.",
+            point: "Analyses the line-end dash ('pause —') snapping that momentum abruptly to enact sudden shock or alarm as depth opens.",
             keywords: ["caesura", "dash", "ruptur", "snap", "shock", "alarm", "abrupt", "halt"],
           },
           {
@@ -154,7 +154,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "Initially, smooth enjambment across 'shallow rail / and reached' propels the clause effortlessly onward, physically enacting the swimmer's fearless glide away from safety as confidence builds. That unbroken momentum is snapped dead by the sharp dash caesura immediately after 'pause —', mimicking the exact instant panic strikes when deep water replaces solid footing. Closing cleanly on an end-stopped full stop at 'heel.' leaves the speaker hanging in sudden vulnerability with all familiar support vanished.",
+          "Initially, smooth enjambment across 'shallow rail / and reached' propels the clause effortlessly onward, physically enacting the swimmer's fearless glide away from safety as confidence builds. That unbroken momentum is snapped dead by the sharp line-end dash immediately after 'pause —', mimicking the exact instant panic strikes when deep water replaces solid footing. Closing cleanly on an end-stopped full stop at 'heel.' leaves the swimmer hanging in sudden vulnerability with all familiar support vanished.",
         commonError:
           "Writing generic structural clichés ('enjambment makes the poem flow nicely and the dash makes the reader pause') without connecting layout to swimming momentum and sudden shock.",
       },
@@ -339,7 +339,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "Across two impeccably symmetrical ABAB quatrains, the poet stages an ironic tension between rigid poetic walls and overflowing private sorrow. In Stanza 1, poised end-stopped lines mirror disciplined self-control while the metaphor of everyday chatter as 'ordinary bricks' forming 'a wall' implies small talk acts defensively as a fragile shield holding tears back. Crossing the threshold of the 'velvet cord' in Stanza 2 sharpens the divide between public performance ('smile and wave') and private agony: running enjambment past line 6 drops composure into the desperate physical verb 'grip'. Finally, the closing line lets 'tidy manners break', while the ambiguous verb 'spend' arguably conveys both aching emotional cost and exhausted relief once polite restraint finally dissolves.",
+          "Across two impeccably symmetrical ABAB quatrains, the poet stages an ironic tension between rigid poetic walls and overflowing private sorrow. In Stanza 1, poised end-stopped lines and the clipped comma caesuras of 'train times, coats, the rain you leave' mirror disciplined self-control while the metaphor of everyday chatter as 'ordinary bricks' forming 'a wall' implies small talk acts defensively as a fragile shield holding tears back. Crossing the threshold of the 'velvet cord' in Stanza 2 sharpens the divide between public performance ('smile and wave') and private agony: running on past line 6's comma, the sentence drops composure into the desperate physical verb 'grip'. Finally, the closing line lets 'tidy manners break', while the ambiguous verb 'spend' arguably conveys both aching emotional cost and exhausted relief once polite restraint finally dissolves.",
         commonError:
           "Assuming the neat ABAB rhyme scheme means the poem feels calm and cheerful, instead of spotting how orderly form visually mirrors emotional repression until line 8 breaks open.",
       },
@@ -467,7 +467,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "This weak conclusion commits two classic flaws: it recycles a dull technique list ('imagery, rhyme, and caesura') and relies on empty praise ('very effectively', 'nice') without evaluating human meaning. Stronger closing judgement: Ultimately, 'Outgrown Coat' suggests that although childhood bodies inevitably leave familiar garments behind, sensory memory refuses to shrink away. By contrasting the title's tight 'sleeves' against a chestnut that still 'fits my palm', the poet leaves readers with the quiet paradox that we outgrow sizes without ever outgrowing wonder.",
+          "This weak conclusion commits two classic flaws: it recycles a dull technique list ('imagery, rhyme, and caesura') and relies on empty praise ('very effectively', 'nice') without evaluating human meaning. Stronger closing judgement: Ultimately, 'Outgrown Coat' suggests that although childhood bodies inevitably leave familiar garments behind, sensory memory refuses to shrink away. By setting sleeves that 'stop short' against a chestnut that still 'fits my palm', the poet leaves readers with the quiet paradox that we outgrow sizes without ever outgrowing wonder.",
         commonError:
           "Rewriting the conclusion by merely repeating Paragraph 1's opening quotation rather than zooming out to a reflective final verdict linked back to the title.",
       },
@@ -578,7 +578,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "Frost compresses cosmic apocalypse into human psychology through twin elemental metaphors: scorching 'fire' embodies consuming 'desire', while after the volta 'But', numbing 'ice' embodies cold, unforgiving 'hate'. Rather than using melodramatic horror, the speaker adopts eerily casual, conversational understatement — noting what he has 'tasted' and remarking politely that ice 'Is also great' — creating sardonic irony that makes global ruin sound chillingly routine. Compressing the final two lines down to clipped three- and four-syllable beats locked by the sharp chime 'ice / suffice' snaps the poem shut with cold, matter-of-fact finality.",
+          "Frost compresses cosmic apocalypse into human psychology through twin elemental metaphors: scorching 'fire' embodies consuming 'desire', while after the volta 'But', numbing 'ice' embodies cold, unforgiving 'hate'. Rather than using melodramatic horror, the speaker adopts eerily casual, conversational understatement — noting what he has 'tasted' and remarking politely that ice 'Is also great' — creating sardonic irony that makes global ruin sound chillingly routine. Compressing the final two lines down to clipped four-syllable beats locked by the sharp chime 'ice / suffice' snaps the poem shut with cold, matter-of-fact finality.",
         commonError:
           "Reading 'Is also great' literally as cheerful praise instead of recognising Frost's dark understatement and sardonic irony.",
       },

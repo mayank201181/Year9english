@@ -153,7 +153,7 @@ export const mcqPapers: Paper[] = [
           "Think about how contrast makes a sudden syntactic drop stand out.",
         ],
         explanation:
-          "Pacing works through **contrast**: the leisurely, 18-word opening builds everyday normality, so the sudden full stop and one-word minor sentence *'Silence.'* snaps the reader into tense alertness.",
+          "Pacing works through **contrast**: the leisurely, 17-word opening builds everyday normality, so the sudden full stop and one-word minor sentence *'Silence.'* snaps the reader into tense alertness.",
       },
       {
         id: "power-conflict-short-stories-m1-q08",
@@ -350,7 +350,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "tension-pacing-syntax",
         question:
-          "In the *example story* *The Tell-Tale Heart* by Edgar Allan Poe, the narrator spends paragraphs inching a lantern open by a single ray before revealing the old man's eye.\n\nWhy does stretching ten seconds of action across pages intensify suspense?",
+          "In the *example story* *The Tell-Tale Heart* by Edgar Allan Poe, the narrator spends paragraphs inching a lantern open by a single ray before revealing the old man's eye.\n\nWhy does stretching a few moments of action across long, slow paragraphs intensify suspense?",
         options: [
           "Because slow exposition removes all fear so readers relax before the ending",
           "Because gothic short stories forbid any short sentences during nighttime scenes",
@@ -426,7 +426,7 @@ export const mcqPapers: Paper[] = [
           "Look for the response that links rhythmic *contrast* directly to a specific shift in atmosphere.",
         ],
         explanation:
-          "Top-band syntax analysis explains **contrast** and psychological impact: contrasting the serene 21-word opening against brutal two-word clauses (*'Glass shattered. Sirens wailed.'*) dramatises safety shattering overnight. The classic student trap is writing the generic formula *'uses short sentences to speed up the pace and create tension'* without explaining *why* they hit hard here.",
+          "Top-band syntax analysis explains **contrast** and psychological impact: contrasting the serene 21-word opening against brutal two-word clauses (*'Glass shattered. Sirens wailed.'*) dramatises safety shattering in an instant. The classic student trap is writing the generic formula *'uses short sentences to speed up the pace and create tension'* without explaining *why* they hit hard here.",
       },
     ],
   },
@@ -2425,11 +2425,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Count how many words sit inside the quotation marks (22 words!).",
+          "Count how many words sit inside the quotation marks (21 words!).",
           "Spot the banned generic phrase at the very end ('makes the reader want to read on').",
         ],
         explanation:
-          "The draft commits two classic Year 9 exam mistakes: copying a bloated 22-word **block quotation** instead of zooming into 2–5 loaded words (*'slammed shut'*, *'crept'*), and closing on empty filler (*'makes the reader want to read on'*) instead of analysing claustrophobia or silenced fear.",
+          "The draft commits two classic Year 9 exam mistakes: copying a bloated 21-word **block quotation** instead of zooming into 2–5 loaded words (*'slammed shut'*, *'crept'*), and closing on empty filler (*'makes the reader want to read on'*) instead of analysing claustrophobia or silenced fear.",
       },
       {
         id: "power-conflict-short-stories-m6-q14",

@@ -452,17 +452,17 @@ export const morePapers: Paper[] = [
         guideRef: "bonds-loyalty-essay-craft",
         marks: 4,
         question:
-          "In Act 4, Scene 1, Bassanio declares he would sacrifice his new wife to save Antonio, and disguised Portia murmurs:\n\n> **Portia (aside):** *Your wife would give you little thanks for that, / If she were by, to hear you make the offer.*\n\nAnalyse how Shakespeare uses the **aside**, dramatic irony and tone here to explore competing loyalties.",
+          "In Act 4, Scene 1, Bassanio declares he would sacrifice his new wife to save Antonio, and disguised Portia replies:\n\n> **Portia:** *Your wife would give you little thanks for that, / If she were by, to hear you make the offer.*\n\nAnalyse how Shakespeare uses dramatic irony and tone here to explore competing loyalties.",
         hints: [
           "Identify why the conditional clause 'If she were by' sparks immediate dramatic irony for the audience.",
           "Explain how Portia's wry, dry tone briefly relieves unbearable courtroom tension.",
           "Link this collision between friendship and marriage forward to Act 5, Scene 1.",
         ],
         modelAnswer:
-          "At the peak of courtroom dread, Shakespeare injects razor-sharp dramatic irony through Portia's whispered aside. Because only spectators and Nerissa know that 'Balthasar' is actually Bassanio's wife standing right beside him, the playful conditional 'If she were by' winks directly at the audience and supplies brief wry comic relief. Beneath the humour, however, Bassanio's rash vow exposes a real collision between his intense homosocial friendship bond with Antonio and his brand-new marriage pledge. Structurally, this sharp aside directly foreshadows Portia's Act 5 ring trick, where she will test Bassanio and assert equal authority in marriage.",
+          "At the peak of courtroom dread, Shakespeare injects razor-sharp dramatic irony through Portia's dry retort. Because only spectators and Nerissa know that 'Balthasar' is actually Bassanio's wife standing right beside him, the playful conditional 'If she were by' winks directly at the audience and supplies brief wry comic relief. Beneath the humour, however, Bassanio's rash vow exposes a real collision between his intense homosocial friendship bond with Antonio and his brand-new marriage pledge. Structurally, this sharp retort directly foreshadows Portia's Act 5 ring trick, where she will test Bassanio and assert equal authority in marriage.",
         markScheme: [
           {
-            point: "Explains dramatic irony of the aside — audience knows Balthasar IS Portia standing beside Bassanio ('If she were by')",
+            point: "Explains dramatic irony — audience knows Balthasar IS Portia standing beside Bassanio ('If she were by')",
             keywords: ["dramatic irony", "balthasar", "disguise", "spectators", "conditional", "beside"],
           },
           {
@@ -560,7 +560,7 @@ export const morePapers: Paper[] = [
         guideRef: "bonds-loyalty-essay-craft",
         marks: 4,
         question:
-          "Read Lorenzo's lyrical line opening Act 5, Scene 1:\n\n> **Lorenzo:** *How sweet the moonlight sleeps upon this bank!*\n\nAnalyse how Shakespeare uses imagery and structural **juxtaposition** here immediately after Act 4, Scene 1 — and why thoughtful modern audiences may still feel uneasy.",
+          "Read Lorenzo's lyrical line from Act 5, Scene 1:\n\n> **Lorenzo:** *How sweet the moonlight sleeps upon this bank!*\n\nAnalyse how Shakespeare uses imagery and structural **juxtaposition** here immediately after Act 4, Scene 1 — and why thoughtful modern audiences may still feel uneasy.",
         hints: [
           "Identify the gentle personification ('sleeps') and soft sibilance ('sweet', 'sleeps').",
           "Explain the stark atmospheric contrast straight after Shylock's devastating courtroom collapse.",
@@ -679,7 +679,7 @@ export const morePapers: Paper[] = [
           "Integrate shifting Elizabethan vs modern audience responses and conclude on why the play resists tidy comic closure ('problem comedy').",
         ],
         modelAnswer:
-          "Throughout The Merchant of Venice, Shakespeare weaves commercial, friendship, marital and filial bonds into a single dramatic web to expose that every vow — whether sealed in ink or gold — carries an uneasy price. In Venice's commercial bond, Shylock's 'equal pound' turns human flesh into cold contract; on stage, silently whetting his knife beside brass scales makes legal rigidity terrifying, yet his literalism rebounds catastrophically under Portia's 'no jot of blood' peripeteia, costing him his estate and religious identity. Meanwhile, Antonio's selfless friendship bond ('my purse, my person') risks his body in Act 1 and his 'soul upon the forfeit' as surety in Act 5, yet its emotional cost leaves him quietly alone among three couples in cyclical solitude. In Belmont, Portia turns her golden wedding ring into a comic stage prop echoing Shylock's contract, using wry Act 4 asides and Act 5's ring trick to outmanoeuvre male homosocial loyalty and win equal marital respect. Finally, Jessica breaks her family bond ('Our house is hell') by bartering Leah's turquoise ring, gaining romance at the price of her father's ruin. Whereas Elizabethan spectators might have cheered Christian victory, modern post-Holocaust audiences recognise why competing unpaid human costs define this play as an enduring problem comedy.",
+          "Throughout The Merchant of Venice, Shakespeare weaves commercial, friendship, marital and filial bonds into a single dramatic web to expose that every vow — whether sealed in ink or gold — carries an uneasy price. In Venice's commercial bond, Shylock's 'equal pound' turns human flesh into cold contract; on stage, silently whetting his knife beside brass scales makes legal rigidity terrifying, yet his literalism rebounds catastrophically under Portia's 'no jot of blood' peripeteia, costing him his estate and religious identity. Meanwhile, Antonio's selfless friendship bond ('my purse, my person') risks his body in Act 1 and his 'soul upon the forfeit' as surety in Act 5, yet its emotional cost leaves him quietly alone among three couples in cyclical solitude. In Belmont, Portia turns her golden wedding ring into a comic stage prop echoing Shylock's contract, using wry Act 4 retorts and Act 5's ring trick to outmanoeuvre male homosocial loyalty and win equal marital respect. Finally, Jessica breaks her family bond ('Our house is hell') by bartering Leah's turquoise ring, gaining romance at the price of her father's ruin. Whereas Elizabethan spectators might have cheered Christian victory, modern post-Holocaust audiences recognise why competing unpaid human costs define this play as an enduring problem comedy.",
         markScheme: [
           {
             point: "Opens with a sharp conceptual thesis unifying multiple competing bonds around cost, loyalty and value",

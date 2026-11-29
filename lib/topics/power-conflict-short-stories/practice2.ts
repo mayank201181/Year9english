@@ -528,7 +528,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "Although the captain holds military rank, his animalistic verb 'barked' and violent physical outburst ('slamming his riding crop' until the inkwell 'rattled') betray frustration and cracking authority rather than effortless mastery. By stark contrast, Tomas exudes unshakeable composure: leaning 'calmly' with 'folded' hands while tracking a free 'swallow' beyond the window asserts quiet moral dignity that rises above the room. Rather than signalling terror, Tomas's weaponised silence withholds both fear and confession, subtly flipping psychological control onto the prisoner.",
+          "Although the captain holds military rank, his animalistic verb 'barked' and violent physical outburst ('slamming his riding crop' until the inkwell 'rattled') betray frustration and cracking authority rather than effortless mastery. By stark contrast, Tomas exudes unshakeable composure: leaning 'calmly' with 'folded' hands while tracking a free 'swallow' beyond the window asserts quiet moral dignity that rises above the room. Rather than signalling terror, Tomas's weaponised silence withholds both fear and confession, subtly flipping psychological control to Tomas.",
         commonError:
           "Assuming the captain controls the scene because he shouts loudest and holds a whip, or claiming Tomas stays silent because he is frightened.",
       },
@@ -580,7 +580,7 @@ export const morePapers: Paper[] = [
           "Spot how Miriam turns the em-dash interruption (`—`) around, reclaiming the floor from Sterling's patronising label ('little Miriam').",
           "Analyse how demanding her full title ('Miss Al-Mansoor') while speaking 'softly' signals controlled authority without shouting.",
           "Explain how sliding the 'stamped bank ledger' onto his 'polished mahogany desk' invades his symbol of wealth with undeniable proof.",
-          "Zoom into the final six-word sentence ('smile froze halfway to his eyes') exposing shattered confidence.",
+          "Zoom into the final sentence ('smile froze halfway to his eyes') exposing shattered confidence.",
         ],
         markScheme: [
           {

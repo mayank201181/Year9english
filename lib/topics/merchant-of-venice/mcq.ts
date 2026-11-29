@@ -142,7 +142,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Gold represents glittering outward attraction hiding inner decay.",
-          "Recall the famous proverb coined on Morocco's scroll.",
+          "Recall the famous proverb written on Morocco's scroll.",
         ],
         explanation:
           "Inside the gleaming gold casket sits a **carrion Death (skull)** carrying a scroll beginning *'All that glisters is not gold'* — dramatically embodying the play's **appearance vs reality** motif.",
@@ -600,14 +600,14 @@ export const mcqPapers: Paper[] = [
         question:
           "In Act 4, Scene 1, which chilling physical stage action makes Shylock appear unmistakably threatening right before Portia's entrance?",
         options: [
-          "He silently whets his knife on the sole of his shoe while holding scales",
+          "He silently whets his knife on the sole of his shoe",
           "He smashes the Duke's marble bench with a heavy iron hammer",
           "He locks all the courtroom doors and threatens to poison Bassanio",
           "He tears up Antonio's original signed parchment before the judges",
         ],
         answerIndex: 0,
         hints: [
-          "Recall Gratiano's horrified question: 'Why dost thou whet thy knife so earnestly?'",
+          "Recall Bassanio's horrified question: 'Why dost thou whet thy knife so earnestly?'",
           "Think about how live theatrical props shape audience dread.",
         ],
         explanation:
@@ -691,7 +691,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Compare his blazing rhetorical questions in Act 3.1 with three exhausted monosyllables: 'I am not well.'",
+          "Compare his blazing rhetorical questions in Act 3.1 with four exhausted monosyllables: 'I am not well.'",
           "Think about how an actor physically leaves the stage at this moment.",
         ],
         explanation:
@@ -980,7 +980,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "bonds-loyalty-essay-craft",
         question:
-          "In Act 4, Scene 1, Bassanio cries he would sacrifice his wife to save Antonio, and disguised Portia murmurs in an **aside**: *'Your wife would give you little thanks for that, / If she were by, to hear you make the offer.'* What two effects does this line achieve?",
+          "In Act 4, Scene 1, Bassanio cries he would sacrifice his wife to save Antonio, and disguised Portia drily replies: *'Your wife would give you little thanks for that, / If she were by, to hear you make the offer.'* What two effects does this line achieve?",
         options: [
           "Dramatic irony and comic relief that foreshadow the Act 5 ring test",
           "Tragic pathos proving Portia intends to divorce Bassanio immediately",
@@ -993,7 +993,7 @@ export const mcqPapers: Paper[] = [
           "Notice how this clash between friendship and marriage resurfaces in Act 5, Scene 1.",
         ],
         explanation:
-          "Portia's wry **aside** sparks instant **dramatic irony** and brief **comic relief** during the trial, while setting up her Act 5 ring test to rebalance Bassanio's friendship and marital loyalties.",
+          "Portia's wry reply sparks instant **dramatic irony** and brief **comic relief** during the trial, while setting up her Act 5 ring test to rebalance Bassanio's friendship and marital loyalties.",
       },
       {
         id: "merchant-of-venice-m3-q08",
@@ -1173,7 +1173,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "They warn Shylock that showing pity will bankrupt his entire household",
           "They mock the Duke for lacking legal skill compared with Padua's scholars",
-          "They balance 'gives' against 'takes' to show mercy enriches both judge and accused",
+          "They balance 'gives' against 'takes' to show mercy enriches both giver and receiver",
           "They prove Venetian statutes forbid collecting interest on foreign contracts",
         ],
         answerIndex: 2,
@@ -1446,7 +1446,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "portia-trial-mercy-justice",
         question:
-          "In Portia's opening courtroom line — *'The quality of mercy is not strained'* — why is understanding the Elizabethan meaning of *'strained'* (*forced / compelled*) essential to spotting Act 4's irony?",
+          "In the opening line of Portia's Mercy Speech — *'The quality of mercy is not strained'* — why is understanding the Elizabethan meaning of *'strained'* (*forced / compelled*) essential to spotting Act 4's irony?",
         options: [
           "Because minutes later the Christian court forces Shylock to convert against his will",
           "Because Antonio strains his voice while begging Bassanio for 6,000 ducats",
@@ -1487,7 +1487,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "portia-trial-mercy-justice",
         question:
-          "At the climax of Act 4, Scene 1, Portia halts Shylock's raised blade with three quiet words: *'Tarry a little; there is something else.'* How does the calm imperative *'Tarry a little'* heighten drama?",
+          "At the climax of Act 4, Scene 1, Portia halts Shylock's raised blade with a quiet command: *'Tarry a little; there is something else.'* How does the calm imperative *'Tarry a little'* heighten drama?",
         options: [
           "It shows Portia panicking and begging the Duke for armed courtroom guards",
           "It warns Bassanio to hurry back to Belmont before the caskets lock shut",
@@ -1592,7 +1592,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "bonds-loyalty-essay-craft",
         question:
-          "Responding privately to Bassanio's rash courtroom vow in Act 4, Scene 1, disguised Portia adds the sly conditional clause *'If she were by'* ('if your wife were present'). Why does that three-word clause wink knowingly at spectators?",
+          "Responding to Bassanio's rash courtroom vow in Act 4, Scene 1, disguised Portia adds the sly conditional clause *'If she were by'* ('if your wife were present'). Why does that four-word clause wink knowingly at spectators?",
         options: [
           "Because Portia is actually waiting far away in Belmont with Nerissa",
           "Because Bassanio already knows Balthasar is Portia and is teasing her back",
@@ -1605,7 +1605,7 @@ export const mcqPapers: Paper[] = [
           "Notice the sly wink embedded in pretending his wife is absent ('If she were by').",
         ],
         explanation:
-          "The conditional *'If she were by'* ('if she were present') sparks instant **dramatic irony** because Portia IS standing directly in front of Bassanio in Balthasar's robes, silently registering that he just offered to sacrifice her for Antonio. Do not mistake this wry aside for a confession overheard by Bassanio — he remains completely clueless until Act 5.",
+          "The conditional *'If she were by'* ('if she were present') sparks instant **dramatic irony** because Portia IS standing directly in front of Bassanio in Balthasar's robes, silently registering that he just offered to sacrifice her for Antonio. Bassanio hears the remark but, not recognising Balthasar, remains completely clueless until Act 5.",
       },
       {
         id: "merchant-of-venice-m4-q17",
@@ -1613,7 +1613,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "bonds-loyalty-essay-craft",
         question:
-          "Why is Shylock's final line in Act 4, Scene 1 — *'I am content… I pray you give me leave to go from hence; / I am not well'* — built from flat, bare **monosyllables**?",
+          "Why is Shylock's final line in Act 4, Scene 1 — *'I am content… I pray you give me leave to go from hence; / I am not well'* — built largely from flat, bare **monosyllables**?",
         options: [
           "Its stripped-back exhaustion contrasts painfully with his earlier commanding rhetoric",
           "It shows Shylock eagerly rushing home to celebrate his upcoming baptism",
@@ -1626,7 +1626,7 @@ export const mcqPapers: Paper[] = [
           "Listen to the bitter irony hidden inside the polite formula 'I am content'.",
         ],
         explanation:
-          "After four acts of towering eloquence, shrinking Shylock's voice into hollow, exhausted monosyllables (*'I am content'*, *'I am not well'*) makes his psychological collapse devastatingly audible on stage. A common error is taking *'I am content'* literally as genuine satisfaction rather than coerced surrender.",
+          "After four acts of towering eloquence, shrinking Shylock's voice into hollow, exhausted monosyllables (*'I am not well'*) makes his psychological collapse devastatingly audible on stage. A common error is taking *'I am content'* literally as genuine satisfaction rather than coerced surrender.",
       },
       {
         id: "merchant-of-venice-m4-q18",
@@ -1667,7 +1667,7 @@ export const mcqPapers: Paper[] = [
           "Recall the real-world idioms listed in the guide: one comes from Shylock's lethal contract, and the other from Shylock describing how he speaks humbly ('with bated breath').",
         ],
         explanation:
-          "Both *'a pound of flesh'* and *'with bated breath'* (alongside *'All that glisters is not gold'* and *'Love is blind'*) come directly from *The Merchant of Venice*. Do not confuse them with idioms from *Othello* (*'green-eyed monster'*), *Romeo and Juliet* (*'wild-goose chase'*), or *The Tempest* (*'brave new world'*).",
+          "Both *'a pound of flesh'* and *'with bated breath'* (alongside *'All that glisters is not gold'* and *'Love is blind'*) are popularised by *The Merchant of Venice*. Do not confuse them with idioms from *Othello* (*'green-eyed monster'*), *Romeo and Juliet* (*'wild-goose chase'*), or *The Tempest* (*'brave new world'*).",
       },
       {
         id: "merchant-of-venice-m4-q20",
@@ -2355,7 +2355,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "bonds-loyalty-essay-craft",
         question:
-          "Shakespeare gives **Shylock** a famous **aside** in Act 1, Scene 3 (*'I hate him for he is a Christian...'*) and **Portia** a famous **aside** in Act 4, Scene 1 (*'Your wife would give you little thanks...'*). How does he use the exact same device for contrasting effects?",
+          "Shakespeare gives **Shylock** a famous **aside** in Act 1, Scene 3 (*'I hate him for he is a Christian...'*) and **Portia** a famous ironic reply in Act 4, Scene 1 (*'Your wife would give you little thanks...'*). How does he use dramatic irony in each for contrasting effects?",
         options: [
           "Both asides are shouted openly to the whole cast to provoke fistfights onstage",
           "Shylock's aside supplies slapstick humour, whereas Portia's aside builds murderous dread",
@@ -2364,11 +2364,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Compare the mood each secret remark whispers to the audience: venomous hatred vs playful wifely teasing.",
+          "Compare the mood each remark creates for the audience: venomous hatred vs playful wifely teasing.",
           "Remember what distinguishes an aside (other characters remain onstage unheard) from a soliloquy (speaker alone).",
         ],
         explanation:
-          "Shakespeare flexes the **aside** across opposite registers: Shylock's Act 1.3 aside sparks dark dramatic irony and foreboding before the 'merry bond', whereas Portia's Act 4.1 aside breaks intolerable courtroom tension with dry irony while foreshadowing the Act 5 ring test. Confusing an aside with a solo soliloquy loses drama-terminology precision.",
+          "Shakespeare flexes **dramatic irony** across opposite registers: Shylock's Act 1.3 aside sparks dark dramatic irony and foreboding before the 'merry bond', whereas Portia's Act 4.1 reply (heard by Bassanio, who does not recognise her) breaks intolerable courtroom tension with dry irony while foreshadowing the Act 5 ring test. Confusing an aside with a solo soliloquy loses drama-terminology precision.",
       },
       {
         id: "merchant-of-venice-m6-q13",

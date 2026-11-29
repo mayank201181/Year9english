@@ -309,7 +309,7 @@ export const practice: TopicPractice = {
           guideRef: "shylock-villain-or-victim",
           question:
             "In Act 1, Scene 3, Shylock confronts Antonio: *'You call me misbeliever, cut-throat ______, / And spet upon my Jewish gaberdine.'* Type the single dehumanising animal noun Antonio calls him.",
-          answer: { type: "text", accept: ["dog", "cur"], display: "dog" },
+          answer: { type: "text", accept: ["dog"], display: "dog" },
           traps: [
             { spec: { type: "text", accept: ["wolf", "devil", "rat", "serpent"] }, feedback: "Gratiano later calls him a wolf and Antonio calls him 'the devil', but right beside 'cut-throat' in Act 1, Scene 3 is **dog**." },
           ],
@@ -583,7 +583,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "Two words: the first is Shakespeare's legal word for a foreigner/outsider (starting with A); the second means a written law.",
-            "It legally classifies Venetian-born Shylock as an outsider.",
+            "It legally classifies long-resident Shylock as an outsider.",
           ],
           solution: ["The **Alien Statute** exposes institutional prejudice: even lifelong Venetian resident Shylock is legally treated as an 'alien' with fewer rights."],
         },
@@ -667,7 +667,7 @@ export const practice: TopicPractice = {
             "He eloped with Shylock's daughter in Act 2.",
             "Starts with L.",
           ],
-          solution: ["**Lorenzo** opens Act 5 with lyrical personification (*'moonlight sleeps'*), contrasting Belmont's calm with Venice's trial."],
+          solution: ["**Lorenzo** uses lyrical personification (*'moonlight sleeps'*), contrasting Belmont's calm with Venice's trial."],
         },
         {
           id: "merchant-of-venice-p2-q11",
@@ -764,18 +764,18 @@ export const practice: TopicPractice = {
             "Why is Portia's **ring trick** in Act 5, Scene 1 structurally important rather than merely lighthearted comic filler?",
           hints: [
             "Connect the ring directly to the play's wider motif of 'bonds' and promises.",
-            "Recall Bassanio's Act 4 courtroom comment (offering his wife to save Antonio) and Portia's wry aside.",
+            "Recall Bassanio's Act 4 courtroom comment (offering his wife to save Antonio) and Portia's wry retort.",
             "Explain how the ring trick lets Portia assert female equality in marriage and resolve tension with Antonio.",
           ],
           modelAnswer:
-            "Far from being trivial filler, Portia's ring trick replays the play's central motif of binding promises in a witty comic register. Earlier in Act 4, Scene 1, disguised Portia heard Bassanio swear he would sacrifice his wife to save Antonio, prompting her ironic aside, and then watched him surrender her wedding ring at Antonio's urging — exposing a clash between male homosocial loyalty and marriage vows. By confronting Bassanio in Belmont with sharp dramatic irony before revealing she was Balthasar, Portia asserts her intellectual equality and forces Antonio to stand surety for Bassanio's marital faithfulness, rebalancing power inside her marriage.",
+            "Far from being trivial filler, Portia's ring trick replays the play's central motif of binding promises in a witty comic register. Earlier in Act 4, Scene 1, disguised Portia heard Bassanio swear he would sacrifice his wife to save Antonio, prompting her ironic retort, and then watched him surrender her wedding ring at Antonio's urging — exposing a clash between male homosocial loyalty and marriage vows. By confronting Bassanio in Belmont with sharp dramatic irony before revealing she was Balthasar, Portia asserts her intellectual equality and forces Antonio to stand surety for Bassanio's marital faithfulness, rebalancing power inside her marriage.",
           markScheme: [
             {
               point: "Links the ring to the wider motif of bonds / promises echoing Shylock's contract",
               keywords: ["motif", "promise", "echo", "vow", "contract", "comic register"],
             },
             {
-              point: "Connects back to Act 4, Scene 1's clash between male friendship (Antonio) and marriage (Portia's aside)",
+              point: "Connects back to Act 4, Scene 1's clash between male friendship (Antonio) and marriage (Portia's retort)",
               keywords: ["aside", "friendship", "antonio", "clash", "homosocial", "surrender"],
             },
             {

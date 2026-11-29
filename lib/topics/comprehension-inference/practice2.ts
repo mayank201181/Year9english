@@ -417,7 +417,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "The opening sprawling sentence weaves soothing auditory, visual, and tactile details ('droned', 'spiced tea', 'murmured songs') into a lulling list that immerses the reader in drowsy, communal comfort. Structurally, this calm rhythm snaps abruptly with two clipped sentences that mirror sudden mechanical failure and jolt the reader into suspense. Personifying the motor through 'coughed' makes the vehicle sound frail and failing, while 'dropped' turns nightfall into a heavy, sudden threat that leaves passengers feeling stranded and vulnerable.",
+          "The opening sprawling sentence weaves soothing auditory, visual, and tactile details ('ochre dunes', 'droned', 'warm spiced tea', 'murmured songs') into a lulling list that immerses the reader in drowsy, communal comfort. Structurally, this calm rhythm snaps abruptly with two clipped sentences that mirror sudden mechanical failure and jolt the reader into suspense. Personifying the motor through 'coughed' makes the vehicle sound frail and failing, while 'dropped' turns nightfall into a heavy, sudden threat that leaves passengers feeling stranded and vulnerable.",
         commonError:
           "Simply retelling that the bus broke down in the dark without linking sentence length, sensory listing, and verb choices to the atmospheric shift.",
       },

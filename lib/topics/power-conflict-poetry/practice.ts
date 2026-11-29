@@ -407,7 +407,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "poetic-form-metre-structure",
           question:
-            "In a conflict poem, the closing line of every stanza repeats the exact haunting phrase *“But nothing happens.”* (as in the **example poem** *Exposure*). What one-word structural term names a repeated line returning at stanza boundaries?",
+            "In a conflict poem, the closing line of several stanzas repeats the exact haunting phrase *“But nothing happens.”* (as in the **example poem** *Exposure*). What one-word structural term names a repeated line returning at stanza boundaries?",
           answer: {
             type: "text",
             accept: ["refrain", "a refrain"],
@@ -731,7 +731,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "imagery-sound-connotation",
           question:
-            "Read these original line endings:\n*“They marched into the grey **mist**, / Not one of them would be **missed**.”* — Wait, compare THAT with:\n*“They marched into the frozen **mist**, / Beneath a sky of splintered **mast**.”*\n\nWhat hyphenated sound term names the near-rhyme pairing *“mist / mast”* (shared consonants, shifted vowel)?",
+            "Read these original line endings:\n*“They marched into the grey **mist**, / Not one of them would be **missed**.”* (that is a full rhyme). Now compare:\n*“They marched into the frozen **mist**, / Beneath a sky of splintered **mast**.”*\n\nWhat hyphenated sound term names the near-rhyme pairing *“mist / mast”* (shared consonants, shifted vowel)?",
           answer: {
             type: "text",
             accept: ["half-rhyme", "half rhyme", "pararhyme", "slant rhyme", "near rhyme"],

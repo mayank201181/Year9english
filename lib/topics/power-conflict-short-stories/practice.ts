@@ -112,7 +112,7 @@ export const practice: TopicPractice = {
       ],
       hints: [
         "It is a French literary term meaning 'untying the knot' (or its English equivalent starting with R).",
-        "Recall the five stages: Exposition → Inciting Incident → Rising Action → Climax → ___.",
+        "Recall the five stages: Exposition → Rising Action → Climax → Falling Action → ___.",
       ],
       solution: [
         "The five stages of Freytag's Pyramid finish with the **denouement** (or *resolution*).",
@@ -1280,11 +1280,11 @@ export const practice: TopicPractice = {
         "Zoom into the child's joyous verbs ('knelt', 'laughed aloud', 'called her neighbours') signalling collective awakening.",
       ],
       modelAnswer:
-        "Using tight narrative economy across a compressed three-day structure (Monday to Friday), the writer charts the rise and sudden crack of authoritarian control. Smashing mirrors symbolises a regime erasing self-awareness and identity, initially succeeding as citizens internalise fear with 'lowered chins'. Yet Friday's 'heavy rain' acts as an ironic structural pivot: natural water creates a 'bright puddle' that no decree can smash, exposing the fragility of artificial tyranny. Closing on an uncorrupted child who 'laughed aloud' and gathers her 'neighbours' transforms solitary compliance into joyful collective solidarity, implying human truth always resurfaces.",
+        "Using tight narrative economy across a compressed three-beat structure (Monday to Friday), the writer charts the rise and sudden crack of authoritarian control. Smashing mirrors symbolises a regime erasing self-awareness and identity, initially succeeding as citizens internalise fear with 'lowered chins'. Yet Friday's 'heavy rain' acts as an ironic structural pivot: natural water creates a 'bright puddle' that no decree can smash, exposing the fragility of artificial tyranny. Closing on an uncorrupted child who 'laughed aloud' and gathers her 'neighbours' transforms solitary compliance into joyful collective solidarity, implying human truth always resurfaces.",
       markScheme: [
         {
-          point: "Analyses the compressed three-day timeline (narrative economy) charting oppression to reversal.",
-          keywords: ["econom", "three-day", "timeline", "compress", "monday", "friday", "arc"],
+          point: "Analyses the compressed three-beat timeline (narrative economy) charting oppression to reversal.",
+          keywords: ["econom", "three-beat", "timeline", "compress", "monday", "friday", "arc"],
         },
         {
           point: "Interprets the symbolism of mirrors (identity/truth) and internalised fear ('lowered chins').",
@@ -1309,7 +1309,7 @@ export const practice: TopicPractice = {
       question:
         "Read this unseen extract:\n\n*For six floors the stairwell stayed cold and empty, echoing only the soft brush of her coat against damp concrete while she rehearsed the false name over and over beneath her breath. Floor three. A boot scraped above. Floor two. Keys jingled—fast now, two steps at a time. Floor one. The exit door was chained.*\n\nWrite an evaluative analysis of how **syntax, repetition, and the final reveal** engineer escalating claustrophobia. (4 marks)",
       hints: [
-        "Contrast the winding, anxious 30-word opening sentence with the countdown fragments ('Floor three... Floor two... Floor one').",
+        "Contrast the winding, anxious 32-word opening sentence with the countdown fragments ('Floor three... Floor two... Floor one').",
         "Note how the descending numbers mimic both physical descent and shrinking time.",
         "Examine the dash and escalating acoustic threats ('boot scraped', 'Keys jingled—fast now').",
         "Analyse the brutal finality of the five-word passive closing sentence ('The exit door was chained.').",
@@ -1347,7 +1347,7 @@ export const practice: TopicPractice = {
         "Unpack Lady Vane's veiled euphemism ('quiet solutions') and aristocratic poise ('porcelain teacup', 'gloved fingers').",
         "Note how Theo mirrors her soft register ('asked softly') rather than shouting, letting the brass key speak for him.",
         "Explain how placing the 'small brass key' (Chekhov's prop) exposes her hidden tyranny.",
-        "Zoom into the final five-word sentence: 'a single sharp rattle' shattering Lady Vane's icy facade.",
+        "Zoom into the final sentence: 'a single sharp rattle' shattering Lady Vane's icy facade.",
       ],
       modelAnswer:
         "Lady Vane opens with refined aristocratic intimidation: the delicacy of 'porcelain' and 'gloved fingers' conveys aloof control, while the chilling euphemism 'quiet solutions' disguises domestic coercion as family duty. Rather than losing composure, Theo matches her quiet register ('asked softly') and weaponises an incisive question paired with concrete proof—placing the 'small brass key' directly beside her saucer to invade her immaculate territory. The culminating power reversal arrives without a single word of speech: 'a single sharp rattle' fractures Lady Vane's rehearsed poise, revealing sudden panic beneath polite tyranny.",

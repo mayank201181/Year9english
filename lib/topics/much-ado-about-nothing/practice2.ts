@@ -325,7 +325,7 @@ export const morePapers: Paper[] = [
           "Anchor your argument in concrete quotations from Act 1 ('only heir', 'buy such a jewel'), Act 4 ('rotten orange', 'Death is the fairest cover'), and Beatrice's voice ('O God, that I were a man!').",
         ],
         modelAnswer:
-          "Shakespeare arguably exposes Messina's honour code as a brutal double standard that reduces noblewomen's reputations to fragile male-owned commodities. Whereas officers like Claudio and Benedick prove honour through battlefield courage and joke lightly about bachelorhood, noblewomen depend entirely on silence, filial obedience and spotless pre-marital chastity — meaning one unproved rumour can destroy both bride and family name. In Act 1, Scene 1, Claudio's economic diction asking whether Hero is Leonato's 'only heir' and whether the world can 'buy such a jewel' frames courtship like a commercial acquisition. That transactional mindset erupts violently in Act 4, Scene 1 when Claudio discards Hero as a 'rotten orange' and Leonato instantly believes high-ranking men over his weeping daughter, declaring 'Death is the fairest cover for her shame'. Even outspoken Beatrice — who resists being 'overmastered' in Act 2 — collides with patriarchal powerlessness in church, crying 'O God, that I were a man!' because women cannot duel to defend honour. While an Elizabethan audience recognised the harsh social reality of female chastity codes, modern spectators are left acutely disturbed by how easily male pride reduces an innocent woman to damaged goods.",
+          "Shakespeare arguably exposes Messina's honour code as a brutal double standard that reduces noblewomen's reputations to fragile male-owned commodities. Whereas officers like Claudio and Benedick prove honour through battlefield courage and joke lightly about bachelorhood, noblewomen depend entirely on silence, filial obedience and spotless pre-marital chastity — meaning one unproved rumour can destroy both bride and family name. In Act 1, Scene 1, Claudio checking that Hero is Leonato's 'only heir' (Don Pedro's phrase) and asking whether the world can 'buy such a jewel' frames courtship like a commercial acquisition. That transactional mindset erupts violently in Act 4, Scene 1 when Claudio discards Hero as a 'rotten orange' and Leonato instantly believes high-ranking men over his weeping daughter, declaring 'Death is the fairest cover for her shame'. Even outspoken Beatrice — who resists being 'overmastered' in Act 2 — collides with patriarchal powerlessness in church, crying 'O God, that I were a man!' because women cannot duel to defend honour. While an Elizabethan audience recognised the harsh social reality of female chastity codes, modern spectators are left acutely disturbed by how easily male pride reduces an innocent woman to damaged goods.",
         markScheme: [
           {
             point: "Presents a sharp conceptual thesis evaluating patriarchy and women treated as fragile commodities",
@@ -460,19 +460,19 @@ export const morePapers: Paper[] = [
           "Read this weak Year 9 student response:\n\n> *In Act 3 Scene 5 Dogberry talks too much so Leonato calls him tedious and tells him to go away and examine the prisoners himself. This makes the reader want to read on because something bad is going to happen.*\n\nRewrite this as a top-band **WHAT–HOW–WHY** analytical paragraph.",
         hints: [
           "Cut plot summary and replace 'the reader' and 'want to read on' with Shakespeare's craft and a live theatre audience.",
-          "Embed short quotations ('tedious', 'examine') and name a precise method (curt imperative, contrast, malapropisms).",
+          "Embed short quotations ('tedious', 'Take their examination') and name a precise method (curt imperative, contrast, malapropisms).",
           "Name dramatic irony and specify the exact emotion (frustration or dread) because the Watch already captured Borachio.",
         ],
         modelAnswer:
-          "Shakespeare intensifies painful dramatic irony in Act 3, Scene 5 by contrasting Leonato's aristocratic impatience with Dogberry's pompous malapropisms. When Messina's governor dismissively labels the constable 'tedious' and issues the curt imperative to 'examine' the suspects alone, Shakespeare exposes how class snobbery and haste blind noble authority to vital truth. Watching live in the theatre, the audience experiences acute frustration and dread because we already know Borachio's arrest in Act 3, Scene 3 could prevent Hero's public humiliation in the very next scene.",
+          "Shakespeare intensifies painful dramatic irony in Act 3, Scene 5 by contrasting Leonato's aristocratic impatience with Dogberry's pompous malapropisms. When Messina's governor dismissively labels the constable 'tedious' and issues the curt imperative 'Take their examination yourself', Shakespeare exposes how class snobbery and haste blind noble authority to vital truth. Watching live in the theatre, the audience experiences acute frustration and dread because we already know Borachio's arrest in Act 3, Scene 3 could prevent Hero's public humiliation in the very next scene.",
         markScheme: [
           {
             point: "Opens with a WHAT claim attributing craft to Shakespeare (cutting plot summary and removing 'reader' / 'want to read on')",
             keywords: ["shakespeare", "intensif", "exposes", "contrasting", "craft", "aristocratic"],
           },
           {
-            point: "Embeds crisp short quotation(s) ('tedious' / 'examine') and names a precise method (imperative / malapropism / contrast)",
-            keywords: ["imperative", "malapropism", "curt", "tedious", "examine", "dismissive"],
+            point: "Embeds crisp short quotation(s) ('tedious' / 'Take their examination') and names a precise method (imperative / malapropism / contrast)",
+            keywords: ["imperative", "malapropism", "curt", "tedious", "examin", "dismissive"],
           },
           {
             point: "Explains class snobbery or noble impatience blinding Leonato to the truth",
@@ -572,7 +572,7 @@ export const morePapers: Paper[] = [
           "Explain how Dogberry solving the crime mocks Messina's supposedly clever aristocrats.",
         ],
         modelAnswer:
-          "Shakespeare weaves high-craft comedy and biting social critique into Dogberry's triumphant blunder. Through the malapropism 'everlasting redemption' — mangling 'damnation' into eternal salvation — Dogberry creates an absurd oxymoron directly beside the harsh verb 'condemned', accidentally blessing the villain he means to curse. Structurally, placing this farce straight after the devastating Church Scene delivers essential comic relief while reassuring spectators that Borachio's confession will rescue Hero. Even more sharply, it delivers social satire: a pompous, illiterate constable uncovers the truth simply by listening in the dark, exposing how pride blinded Prince Don Pedro and Governor Leonato.",
+          "Shakespeare weaves high-craft comedy and biting social critique into Dogberry's triumphant blunder. Through the malapropism 'everlasting redemption' — mangling 'damnation' into eternal salvation — Dogberry creates an absurd oxymoron directly beside the harsh verb 'condemned', accidentally blessing the villain he means to curse. Structurally, placing this farce straight after the devastating Church Scene delivers essential comic relief while reassuring spectators that Borachio's confession will rescue Hero. Even more sharply, it delivers social satire: a pompous, poorly educated constable's watchmen uncover the truth simply by listening in the dark, exposing how pride blinded Prince Don Pedro and Governor Leonato.",
         markScheme: [
           {
             point: "Analyses the malapropism ('redemption' for 'damnation') and comic oxymoron with 'condemned'",

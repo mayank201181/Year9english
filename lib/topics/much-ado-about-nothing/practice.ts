@@ -67,7 +67,7 @@ export const practice: TopicPractice = {
         "Compare her usual quick-fire prose banter with the musical rhythm of her orchard soliloquy.",
         "Ask what dropping comic wit reveals about her genuine emotions.",
       ],
-      explanation: "Shifting Beatrice from conversational prose into structured blank and rhymed verse dramatises the exact moment her emotional guard lowers and genuine love takes hold.",
+      explanation: "Shifting Beatrice from conversational prose into structured rhymed verse dramatises the exact moment her emotional guard lowers and genuine love takes hold.",
     },
     {
       id: "much-ado-about-nothing-quiz-q05",
@@ -458,14 +458,14 @@ export const practice: TopicPractice = {
             "Explain why Shakespeare gives the two symmetrical scenes different emotional weights.",
           ],
           modelAnswer:
-            "Although Shakespeare builds a symmetrical orchard structure for both gullings, he differentiates their literary form and emotional depth. Benedick delivers his soliloquy in conversational prose, saving face through theatrical comedy and rationalising marriage with 'The world must be peopled', inviting the audience to laugh at his vanity. By contrast, Beatrice abandons her witty prose shield for lyrical blank verse and rhyming couplets ('Contempt, farewell!'), revealing genuine humility and vulnerability as she chooses to tame her 'wild heart'. This formal contrast makes Beatrice's transformation feel more poignant and sincere.",
+            "Although Shakespeare builds a symmetrical orchard structure for both gullings, he differentiates their literary form and emotional depth. Benedick delivers his soliloquy in conversational prose, saving face through theatrical comedy and rationalising marriage with 'The world must be peopled', inviting the audience to laugh at his vanity. By contrast, Beatrice abandons her witty prose shield for lyrical rhymed verse ('Contempt, farewell!'), revealing genuine humility and vulnerability as she chooses to tame her 'wild heart'. This formal contrast makes Beatrice's transformation feel more poignant and sincere.",
           markScheme: [
             {
               point: "Identifies Benedick's use of prose and comic/self-mocking tone in Act 2.3",
               keywords: ["prose", "comic", "vanity", "peopled", "rationalis", "self-mock", "humour"],
             },
             {
-              point: "Identifies Beatrice's switch to blank verse / rhyming couplets in Act 3.1",
+              point: "Identifies Beatrice's switch to rhymed verse in Act 3.1",
               keywords: ["verse", "rhym", "couplet", "lyrical", "iambic"],
             },
             {
@@ -736,7 +736,7 @@ export const practice: TopicPractice = {
           guideRef: "deception-noting-hero",
           marks: 4,
           question:
-            "Read this short extract from Act 4, Scene 1:\n\n> **Beatrice:** *Kill Claudio.*\n> **Benedick:** *Ha! not for the wide world.*\n> **Beatrice:** *O God, that I were a man! I would eat his heart in the market-place.*\n\nHow does Shakespeare use language and dramatic contrast here to present Beatrice's anger and frustration?",
+            "Read this short extract from Act 4, Scene 1:\n\n> **Beatrice:** *Kill Claudio.*\n> **Benedick:** *Ha! not for the wide world.*\n> **Beatrice:** *... O God, that I were a man! I would eat his heart in the market-place.*\n\nHow does Shakespeare use language and dramatic contrast here to present Beatrice's anger and frustration?",
           hints: [
             "Comment on the abrupt two-word imperative immediately after their prose love confession.",
             "Zoom into the exclamation 'O God, that I were a man!' and link it to Elizabethan gender limits.",
@@ -780,7 +780,7 @@ export const practice: TopicPractice = {
             "Shakespeare makes Dogberry far more than simple clowning by weaving his blunders into the play's core structure. Comically, his pompous malapropisms — such as 'comparisons are odorous' and threatening Borachio with 'everlasting redemption' — provide essential comic relief immediately after the harrowing Church Scene. Structurally, however, Dogberry generates painful dramatic irony in Act 3, Scene 5 when impatient Leonato brushes him off moments before the wedding despite Borachio already being arrested. Ultimately, Shakespeare uses social satire: bumbling working-class watchmen unmask the conspiracy that completely blinds Messina's proud aristocrats.",
           markScheme: [
             {
-              point: "Identifies malapropisms with an accurate textual example ('odorous', 'redemption', 'comprehend', 'ass')",
+              point: "Identifies malapropisms with an accurate textual example ('odorous', 'redemption', 'comprehend')",
               keywords: ["malapropism", "odorous", "redemption", "comprehend", "vagrom"],
             },
             {
@@ -873,7 +873,7 @@ export const practice: TopicPractice = {
       guideRef: "messina-honour-context",
       question:
         "What academic adjective describes the strong social bonding among male soldiers (Don Pedro, Claudio and Benedick) that leads them to trust fellow men above women until Benedick breaks ranks in Act 4?",
-      answer: { type: "text", accept: ["homosocial", "patriarchal"], display: "homosocial" },
+      answer: { type: "text", accept: ["homosocial"], display: "homosocial" },
       traps: [
         { spec: { type: "text", accept: ["soliloquy", "romantic", "chivalric"] }, feedback: "Chivalric refers to knightly courtesy; the precise sociology/literature term for same-sex social solidarity among men is **homosocial** (or patriarchal)." },
       ],

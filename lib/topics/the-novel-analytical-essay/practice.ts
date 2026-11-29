@@ -164,7 +164,7 @@ export const practice: TopicPractice = {
         "What three-word Latin phrase describes a novel opening that plunges the reader straight into the middle of ongoing action or crisis?",
       answer: {
         type: "text",
-        accept: ["in medias res", "in media res"],
+        accept: ["in medias res"],
         display: "In medias res",
       },
       traps: [

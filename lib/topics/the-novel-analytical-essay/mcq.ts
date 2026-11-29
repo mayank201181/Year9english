@@ -1045,9 +1045,9 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "analytical-essay-craft",
         question:
-          "A student wants to quote from a 28-word sentence in an extract: *“Although the hall was crowded with clapping parents and glittering trophies, Dev stared silently at the cracked plaster above the doorway, wishing the floor would open.”* Which quotation choice is sharpest for an essay on alienation?",
+          "A student wants to quote from a 26-word sentence in an extract: *“Although the hall was crowded with clapping parents and glittering trophies, Dev stared silently at the cracked plaster above the doorway, wishing the floor would open.”* Which quotation choice is sharpest for an essay on alienation?",
         options: [
-          "Copying all 28 words into a freestanding indented block before commenting",
+          "Copying all 26 words into a freestanding indented block before commenting",
           "Embedding brief contrasting fragments like “glittering trophies” beside “cracked plaster”",
           "Quoting only the opening conjunction “Although the hall was crowded” on its own",
           "Paraphrasing the whole sentence without referencing any of the writer's actual words",
@@ -1217,7 +1217,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "The verb ‘Politeness’ proves the sisters are shouting furiously at one another.",
           "The adjective ‘Politeness’ creates a vivid picture that makes readers read on.",
-          "Personifying the abstract noun ‘Politeness’ turns courtesy into a cold barrier.",
+          "Comparing the abstract noun ‘Politeness’ to frost turns courtesy into a cold barrier.",
           "The adverb ‘Politeness’ shows the sisters enjoy decorating rooms during winter.",
         ],
         answerIndex: 2,
@@ -1226,7 +1226,7 @@ export const mcqPapers: Paper[] = [
           "Look at how the writer makes that intangible concept 'hang' like frost.",
         ],
         explanation:
-          "*“Politeness”* is an **abstract noun** — an intangible social ideal — which the writer personifies as something that *“hung... like winter frost,”* implying manners now function as an icy barrier concealing estrangement. A common misconception is mislabelling an abstract noun as an adjective or verb during single-word zoom.",
+          "*“Politeness”* is an **abstract noun** — an intangible social ideal — which the writer's simile makes tangible as something that *“hung... like winter frost,”* implying manners now function as an icy barrier concealing estrangement. A common misconception is mislabelling an abstract noun as an adjective or verb during single-word zoom.",
       },
       {
         id: "the-novel-analytical-essay-m3-q19",

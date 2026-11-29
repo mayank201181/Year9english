@@ -232,7 +232,7 @@ Shakespeare structures the Trial Scene like a masterclass in dramatic suspense a
 2. **Portia's Mercy Speech**: Disguised as Balthasar, Portia first pleads with Shylock in soaring **blank verse**:
    > *'The quality of mercy is not strained; / It droppeth as the gentle rain from heaven / Upon the place beneath. It is twice blest: / It blesseth him that gives and him that takes.'*
    - Notice the **natural simile** (*'gentle rain from heaven'*): mercy is organic, freely given, and divinely sanctioned — contrasting sharply with the forced, dry rigidity of *'strained'* law.
-   - Notice the **antithesis and repetition** (*'gives'* and *'takes'*, *'twice blest'*): mercy enriches both judge and accused, elevating earthly power closest to God.
+   - Notice the **antithesis and repetition** (*'gives'* and *'takes'*, *'twice blest'*): mercy enriches both giver and receiver, elevating earthly power closest to God.
 3. **The dramatic reversal (*'no jot of blood'*)**: Just when Shylock cries *'A Daniel come to judgment!'* and steps forward with his knife, Portia halts him with an electrifying technicality:
    > *'Tarry a little; there is something else. / This bond doth give thee here no jot of blood; / The words expressly are "a pound of flesh."'*
    By holding Shylock to the hyper-literal wording he himself demanded, Portia turns strict justice back against him.
@@ -398,7 +398,7 @@ Follow the **Tanglin Year 9 Drama Essay Checklist**:
         {
           title: "Analysing Portia's comic aside in Act 4, Scene 1",
           problem:
-            "In Act 4, Scene 1, Bassanio vows he would sacrifice his new wife to save Antonio, and disguised Portia murmurs: *'Your wife would give you little thanks for that, / If she were by, to hear you make the offer.'* What dramatic purposes does this **aside** serve?",
+            "In Act 4, Scene 1, Bassanio vows he would sacrifice his new wife to save Antonio, and disguised Portia replies: *'Your wife would give you little thanks for that, / If she were by, to hear you make the offer.'* What dramatic purposes does this **aside** serve?",
           steps: [
             "**WHAT**: Shakespeare uses brief comic relief to expose the clash between Bassanio's male friendship bond and his brand-new marriage vow.",
             "**HOW**: Delivered as a dry **aside** packed with **dramatic irony** (only the audience and Nerissa know Balthasar *is* Portia), the conditional clause *'If she were by'* winks knowingly at spectators.",
@@ -594,7 +594,7 @@ Follow the **Tanglin Year 9 Drama Essay Checklist**:
       {
         title: "Everyday idioms coined or popularised by the play",
         detail:
-          "*'A pound of flesh'*, *'All that glisters is not gold'*, *'Love is blind'*, and *'With bated breath'* all come directly from *The Merchant of Venice*!",
+          "*'A pound of flesh'*, *'All that glisters is not gold'*, *'Love is blind'*, and *'With bated breath'* all are popularised by *The Merchant of Venice*!",
         emoji: "💬",
       },
       {

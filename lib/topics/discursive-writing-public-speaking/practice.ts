@@ -330,7 +330,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "Notice the prompt specifies **more than one teacher** (a regular plural already ending in `-s`).",
-            "Ask where the apostrophe sits in `teachers'` versus singular `teacher'`s.",
+            "Ask where the apostrophe sits in `teachers'` versus singular `teacher's`.",
           ],
           solution: [
             "Regular plural possessives ending in `-s` place the apostrophe **after** the final `s` (`teachers'`).",
@@ -499,7 +499,7 @@ export const practice: TopicPractice = {
             "Pivot cleanly with a formal discourse marker ('Nevertheless', 'However', 'Conversely') and weigh why portfolios or a hybrid model better capture real understanding.",
           ],
           modelAnswer:
-            "Admittedly, defenders of traditional examinations raise a fair concern: timed assessments test individual recall under consistent conditions, preventing unequal home support from skewing results. Nevertheless, relying exclusively on high-stakes recall papers rewards short-term cramming over sustained inquiry and penalises anxious learners who think deeply across drafts. Conversely, integrating structured portfolio projects alongside concise exams preserves fairness while cultivating research, revision, and independent critical thinking.",
+            "Admittedly, defenders of traditional examinations raise a fair concern: timed assessments test individual recall under consistent conditions, preventing unequal home support from skewing results. Nevertheless, relying exclusively on high-stakes recall papers rewards short-term cramming over sustained inquiry and penalises anxious learners who think deeply across drafts. Therefore, integrating structured portfolio projects alongside concise exams preserves fairness while cultivating research, revision, and independent critical thinking.",
           markScheme: [
             {
               point: "Opens with a formal concession marker (e.g. admittedly, granted, proponents argue) steel-manning the rival view",
@@ -888,7 +888,7 @@ export const practice: TopicPractice = {
             "Convert 'Clear rules are needed by teachers' into active voice ('teachers must establish clear rules') and link the clauses with a crisp semicolon or colon.",
           ],
           modelAnswer:
-            "Although school tablets accelerate classroom research, their glowing alerts can fracture adolescent attention; consequently, teachers must establish clear usage boundaries to protect deep focus. Technology should serve learning cleanly: sharp routines turn distractions into tools.",
+            "Although school tablets accelerate classroom research, their glowing alerts can fracture adolescent attention; consequently, teachers must establish clear usage boundaries to protect deep focus. Technology should serve learning cleanly, because sharp routines turn distractions into tools.",
           markScheme: [
             {
               point: "Uses a varied non-subject opening (subordinate clause like 'although/while' or participle phrase) to eliminate choppy repetition",
@@ -1167,7 +1167,7 @@ export const practice: TopicPractice = {
       guideRef: "spag-syntax-precision",
       marks: 4,
       question:
-        'A newspaper prints this evasive corporate statement after a ferry breakdown:\n*"Delays were experienced on Friday morning, however, passenger’s (plural) comfort was prioritized by management, it’s hoped normal timetables resume soon."*\n\nWrite a **completely repaired, active-voice journalist’s rewrite** (1–2 crisp sentences) that eliminates the passive evasion, fixes BOTH comma splices, fixes the plural possessive apostrophe, and corrects `it’s` (or replaces it cleanly). (4 marks)',
+        'A newspaper prints this evasive corporate statement after a ferry breakdown:\n*"Delays were experienced on Friday morning, however, passenger’s (plural) comfort was prioritized by management, it’s hoped normal timetables resume soon."*\n\nWrite a **completely repaired, active-voice journalist’s rewrite** (1–2 crisp sentences) that eliminates the passive evasion, fixes BOTH comma splices, fixes the plural possessive apostrophe, and replaces the impersonal `it’s hoped` clause cleanly. (4 marks)',
       hints: [
         "Identify all four errors: (1) evasive passives 'Delays were experienced' / 'was prioritized by management', (2) comma splice before 'however' AND comma splice before 'it’s hoped', (3) plural possessive `passengers'`, (4) passive/impersonal `it’s hoped`.",
         "Put concrete actors first: 'Friday’s breakdown delayed commuters' and 'managers claimed they prioritised passengers’ comfort'.",

@@ -229,7 +229,7 @@ export const practice: TopicPractice = {
           "Notice the writer’s target: is it the polite guide, or the misleading brochure?",
         ],
         explanation:
-          "Contrasting the quoted marketing promise with the guide’s two English words and 'apologetic shrug' uses dry comic understatement to mock exaggerated travel brochures without cruelty toward the guide.",
+          "Contrasting the quoted marketing promise with the guide’s three-word English vocabulary and 'apologetic shrug' uses dry comic understatement to mock exaggerated travel brochures without cruelty toward the guide.",
     },
   ],
 
@@ -480,7 +480,7 @@ export const practice: TopicPractice = {
             "Examine both the unused pencils (habit/lack of real work) and hiding his old badge inside his pocket (quiet grief/loyalty).",
           ],
           modelAnswer:
-            "Arthur appears quietly sidelined and reluctant to let go of his former identity. Arriving early to sharpen pencils he 'never used' suggests he feels redundant or underused after the takeover, clinging to old routines for purpose. Keeping his old badge hidden inside his pocket implies deep nostalgia and quiet grief for his previous team, yet a guarded awareness that displaying loyalty openly might now seem unwelcome.",
+            "Arthur appears quietly sidelined and reluctant to let go of his former identity. Arriving early to sharpen pencils he 'never used' suggests he feels redundant or underused after the merger, clinging to old routines for purpose. Keeping his old badge hidden inside his pocket implies deep nostalgia and quiet grief for his previous team, yet a guarded awareness that displaying loyalty openly might now seem unwelcome.",
           markScheme: [
             {
               point: "Infers a clear emotional state (e.g. feeling redundant, sidelined, displaced, or grieving his old role)",
@@ -720,7 +720,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 1,
           hints: [
-            "Notice two brisk four-word sentences ('First came… Then came…') speeding into 'vanished beneath'.",
+            "Notice two brisk short sentences ('First came… Then came…') speeding into 'vanished beneath'.",
             "What does that acceleration make the destruction feel like?",
           ],
           explanation:
@@ -853,7 +853,7 @@ export const practice: TopicPractice = {
             "Also check whose perspective is completely missing from this opening!",
           ],
           modelAnswer:
-            "The writer steers opinion aggressively through loaded diction: 'bureaucrats' reduces officials to faceless, uncaring paper-pushers, while 'crush' and 'punishes' frame a routine safety rule as deliberate cruelty. Second, emotive contrast pits sympathetic 'ordinary residents' who 'cherish' strolls against secretive officials who 'quietly imposed' the lock. Third, selective omission hides any legitimate rationale — such as vandalism, wildlife protection, or policing costs — leaving readers with a purely one-sided verdict.",
+            "The writer steers opinion aggressively through loaded diction: 'bureaucrats' reduces officials to faceless, uncaring paper-pushers, while 'crush' and 'punishes' frame a routine closing-time rule as deliberate cruelty. Second, emotive contrast pits sympathetic 'ordinary residents' who 'cherish' strolls against secretive officials who 'quietly imposed' the lock. Third, selective omission hides any legitimate rationale — such as vandalism, wildlife protection, or policing costs — leaving readers with a purely one-sided verdict.",
           markScheme: [
             {
               point: "Analyses loaded diction ('bureaucrats', 'crush', 'petty', or 'punishes') and its emotionally slanted connotations",
@@ -1007,13 +1007,13 @@ export const practice: TopicPractice = {
         'Read the extract:\n\n*"In its press release, the airline described the nine-hour runway wait as an ‘extended pre-boarding hospitality interval’ — during which each passenger received one warm biscuit and half a paper cup of water."*\n\nWhat one-word literary/bias device describes dressing an unpleasant reality in polite, sanitised corporate phrasing like *extended pre-boarding hospitality interval*?',
       answer: {
         type: "text",
-        accept: ["euphemism", "euphemistic language", "corporate euphemism", "verbal irony", "doublespeak", "loaded euphemism"],
+        accept: ["euphemism", "euphemistic language", "corporate euphemism", "doublespeak", "loaded euphemism"],
         display: "euphemism",
       },
       hints: [
         "Notice how a miserable nine-hour delay is renamed as a pleasant-sounding 'hospitality interval'.",
         "Think of the term for substituting mild, flattering language to disguise something harsh or embarrassing.",
-        "The word starts with 'eu-' (Greek for 'good/pleasant speech').",
+        "The word starts with 'eu-' (Greek for 'good' or 'well').",
       ],
       solution: [
         "Disguising a nine-hour runway delay as a 'hospitality interval' uses **euphemism** (or corporate doublespeak), which the journalist then punctuates with sardonic reality ('one warm biscuit').",
@@ -1144,7 +1144,7 @@ export const practice: TopicPractice = {
         'Read the extract:\n\n*"The school’s anniversary chronicle devoted twelve gleaming pages to rowing trophies, three to the newly gilded entrance gates, and a single footnote at the bottom of page forty-two to the cleaners and bus drivers who kept the campus running through two typhoons."*\n\nWhich single word (beginning with **i**) best names the literary/rhetorical effect created by the glaring mismatch between twelve pages for trophies and one footnote for essential workers?',
       answer: {
         type: "text",
-        accept: ["irony", "ironic", "inequality", "injustice", "indictment"],
+        accept: ["irony", "ironic", "indictment"],
         display: "irony",
       },
       hints: [
@@ -1170,7 +1170,7 @@ export const practice: TopicPractice = {
         "Text B makes a concession ('Yes… yet') and embraces a warm, egalitarian/hopeful tone celebrating shared living heritage.",
       ],
       modelAnswer:
-        "Although both writers encounter noisy, bustling crowds at historic sites, their attitudes diverge sharply from elitist irritation to warm inclusivity. Text A adopts a wryly sardonic and snobbish tone, demeaning fellow visitors through the dismissive simile 'like starlings' and retreating in exasperation to mock their ignorance. Conversely, Text B begins with a realistic concession ('selfie sticks') before pivoting via 'yet' into an appreciative, hopeful tone: rather than resenting crowds, she celebrates global solidarity and living culture ('kept alive'), framing shared wonder as preferable to sterile exclusivity.",
+        "Although both writers encounter noisy, bustling crowds at historic sites, their attitudes diverge sharply from elitist irritation to warm inclusivity. Text A adopts a wryly sardonic and snobbish tone, demeaning fellow visitors through the dismissive simile 'like starlings' and retreating in exasperation to mock their ignorance. Conversely, Text B begins with a realistic concession ('selfie sticks') before pivoting via 'yet' into an appreciative, hopeful tone: rather than resenting crowds, the writer celebrates global solidarity and living culture ('kept alive'), framing shared wonder as preferable to sterile exclusivity.",
       markScheme: [
         {
           point: "Acknowledges the shared premise (both describe noisy/crowded historic landmarks) while integrating both texts comparatively",

@@ -336,7 +336,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "In Stanza 1, clipped lines and strict anaphora ('Four equal bricks') box the verse into a tight symmetry that structurally mirrors a prison cell, while measuring the yard to a 'sigh' shows cold authority compressing even human breath and sorrow. The stanza gap and sharp volta 'Yet' immediately shatter that claustrophobia, pivoting toward quiet resistance. Crucially, Stanza 2 abandons rigid stops for tumbling enjambment ('seeds / right across' and 'wire / spilling'), physically leaping over line breaks just as nature crosses prison fences. Closing on 'bright yellow' wild plants that 'nobody dared hire' adds witty, ironic hope: living freedom bursts through concrete in irrepressible defiance.",
+          "In Stanza 1, clipped lines and strict anaphora ('Four equal bricks') box the verse into a tight symmetry that structurally mirrors a prison cell, while measuring the yard to a 'sigh' shows cold authority compressing even human breath and sorrow. The stanza gap and sharp volta 'Yet' immediately shatter that claustrophobia, pivoting toward quiet resistance. Crucially, Stanza 2 abandons rigid stops for tumbling enjambment ('seeds / right across' and 'wire / spilling'), physically leaping over line breaks just as nature crosses prison fences. Closing on 'bright yellow' wild plants that 'nobody dared hire' adds witty, ironic hope: living freedom bursts through brick and wire in irrepressible defiance.",
         commonError:
           "Analysing only the birds and weeds while ignoring how the shift from boxed, symmetrical phrasing in Stanza 1 to cascading enjambment in Stanza 2 physically enacts breaking out of confinement.",
       },
@@ -442,7 +442,7 @@ export const morePapers: Paper[] = [
           "Read this original stanza mourning young soldiers:\n\n*“Low horns moaned over the sodden **ground**,\nWhere boys lay silent without a **groan**;\nEach folded banner stained the **stone**,\nStill waiting for a peace un**stained**.”*\n\nAnalyse how the poet layers **assonance** and **half-rhyme (pararhyme)** across this stanza to shape tone and withhold closure. [3 marks]",
         hints: [
           "Listen to the stretched long `o` vowels ('Low', 'moaned', 'groan', 'folded', 'stone') — what mournful vocal sound do they mimic?",
-          "Examine the outer half-rhyme pairing 'ground / unstained' (or 'stained / unstained') and the unresolved dissonance.",
+          "Examine the half-rhyme pairings 'ground / groan' and 'stone / unstained' and the unresolved dissonance.",
           "Connect that refused musical harmony directly to lingering grief and unfinished peace.",
         ],
         markScheme: [
@@ -451,7 +451,7 @@ export const morePapers: Paper[] = [
             keywords: ["assonance", "vowel", "mournful", "elegiac", "slow", "stretch", "grief", "lament"],
           },
           {
-            point: "Identifies half-rhyme / pararhyme (e.g. 'ground / unstained' or discordant near-rhyme endings) refusing tidy harmonic resolution.",
+            point: "Identifies half-rhyme / pararhyme (e.g. 'ground / groan' or 'stone / unstained') refusing tidy harmonic resolution.",
             keywords: ["half-rhyme", "half rhyme", "pararhyme", "dissonan", "harmony", "unresolv", "jarring"],
           },
           {
@@ -460,7 +460,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "Across the stanza, repeated long 'o' vowels ('Low', 'moaned', 'groan', 'stone') create heavy assonance that physically slows the cadence into a mournful, elegiac lament. Framing the stanza with unsettling half-rhyme ('ground' against 'unstained') then denies neat musical harmony, leaving the ear jarred. By refusing comforting acoustic closure, the poet mirrors how grief lingers unresolved and how any future peace stays tainted by senseless loss.",
+          "Across the stanza, repeated long 'o' vowels ('Low', 'moaned', 'groan', 'stone') create heavy assonance that physically slows the cadence into a mournful, elegiac lament. Framing the stanza with unsettling half-rhymes ('ground' against 'groan', 'stone' against 'unstained') then denies neat musical harmony, leaving the ear jarred. By refusing comforting acoustic closure, the poet mirrors how grief lingers unresolved and how any future peace stays tainted by senseless loss.",
         commonError:
           "Confusing assonance with alliteration, or noticing the half-rhyme without explaining *why* withholding musical harmony sharpens the stanza's bleak anti-war mood.",
       },
@@ -540,7 +540,7 @@ export const morePapers: Paper[] = [
         guideRef: "imagery-sound-connotation",
         marks: 4,
         question:
-          "Read these lines from the **example poem** *Exposure* by Wilfred Owen:\n\n*“Our brains ache, in the merciless iced east winds that knive us...\nWorried by silence, sentries whisper, curious, nervous,\nBut nothing happens.”*\n\nAnalyse how Owen layers **personification**, **sibilance**, **half-rhyme** and **refrain** to expose wartime futility. [4 marks]",
+          "Read these lines from the **example poem** *Exposure* by Wilfred Owen:\n\n*“Our brains ache, in the merciless iced east winds that knive us...\n[...] Worried by silence, sentries whisper, curious, nervous,\nBut nothing happens.”*\n\nAnalyse how Owen layers **personification**, **sibilance**, **half-rhyme** and **refrain** to expose wartime futility. [4 marks]",
         hints: [
           "Zoom into 'merciless' and 'knive us' — how does Owen transform freezing weather into a ruthless armed enemy?",
           "Listen to the sibilance across 'silence, sentries whisper, curious, nervous' evoking hushed anxiety and whistling wind.",

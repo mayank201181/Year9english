@@ -374,7 +374,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Think about who Claudio speaks to first when he wants to marry Hero — Hero herself, or Don Pedro and Leonato?",
-          "Recall how Hero responds when Leonato tells her to accept whoever asks for her hand.",
+          "Recall how Hero stays silent while Leonato and Antonio tell her to accept the Prince if he asks for her hand.",
         ],
         explanation:
           "In Elizabethan patriarchy, men negotiated marriages directly with fathers or patrons while noblewomen like Hero were expected to obey and be transferred like household property. A common misconception is assuming Hero actively negotiates her own betrothal; in fact, Don Pedro and Leonato settle the match before she says a word.",
@@ -508,7 +508,7 @@ export const mcqPapers: Paper[] = [
           "Think about what dropping witty prose armour tells the audience about her feelings.",
         ],
         explanation:
-          "Beatrice normally dominates scenes in rapid prose. Shifting her into **blank verse and rhyming couplets** (*'true'* / *'adieu'*) removes her comic shield and lets the audience hear sincere, lyrical self-reflection.",
+          "Beatrice normally dominates scenes in rapid prose. Shifting her into **alternately rhymed verse** (*'true'* / *'adieu'*) that closes on a couplet removes her comic shield and lets the audience hear sincere, lyrical self-reflection.",
       },
       {
         id: "much-ado-about-nothing-m2-q05",
@@ -1142,7 +1142,7 @@ export const mcqPapers: Paper[] = [
           "Notice the hilarious gap between defending his dignity and begging to be recorded as 'an ass'.",
         ],
         explanation:
-          "Dogberry is so obsessed with his official dignity (*'I am a wise fellow... and one that hath two gowns'*) that he begs the Sexton to permanently record him as an ass — comically echoing the nobles' own obsession with reputation.",
+          "Dogberry is so obsessed with his official dignity (*'I am a wise fellow... and one that hath two gowns'*) that he wishes the departed Sexton were there to record him officially as an ass — comically echoing the nobles' own obsession with reputation.",
       },
       {
         id: "much-ado-about-nothing-m3-q15",
@@ -1212,7 +1212,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "dogberry-analytical-essays",
         question:
-          "In Act 3, Scene 5, Leonato dismisses Dogberry as *'tedious'* and snaps at him to *'examine'* the prisoners himself before rushing to the wedding. What does this curt imperative expose?",
+          "In Act 3, Scene 5, Leonato dismisses Dogberry as *'tedious'* and snaps *'Take their examination yourself'* before rushing to the wedding. What does this curt imperative expose?",
         options: [
           "Leonato's careful confidence in Dogberry's superior legal training",
           "Leonato's secret fear that Borachio will implicate him in a crime",
@@ -1225,7 +1225,7 @@ export const mcqPapers: Paper[] = [
           "Connect Leonato's impatience to the tragic catastrophe that erupts in the very next scene.",
         ],
         explanation:
-          "Calling Dogberry *'tedious'* and issuing the curt imperative *'examine'* exposes how aristocratic impatience and class snobbery blind Messina's governor right before the Church Scene. Students often blame only Dogberry's rambling, overlooking Shakespeare's satire of Leonato's condescending rush.",
+          "Calling Dogberry *'tedious'* and issuing the curt imperative *'Take their examination yourself'* exposes how aristocratic impatience and class snobbery blind Messina's governor right before the Church Scene. Students often blame only Dogberry's rambling, overlooking Shakespeare's satire of Leonato's condescending rush.",
       },
       {
         id: "much-ado-about-nothing-m3-q19",
@@ -1487,7 +1487,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "deception-noting-hero",
         question:
-          "Why does Shakespeare position Claudio's cruel altar denunciation (Act 4, Scene 1) right after the hilarious orchard gullings of Benedick and Beatrice (Acts 2.3 and 3.1)?",
+          "Why does Shakespeare position Claudio's cruel altar denunciation (Act 4, Scene 1) soon after the hilarious orchard gullings of Benedick and Beatrice (Acts 2.3 and 3.1)?",
         options: [
           "To give the actors playing Beatrice and Benedick a long break backstage",
           "To prove that romantic comedy plots cannot survive past the third act",
@@ -1880,7 +1880,7 @@ export const mcqPapers: Paper[] = [
           "Ask which character makes the audience laugh more and which moves the audience more deeply.",
         ],
         explanation:
-          "While Benedick's prose soliloquy leans into theatrical vanity and laughs, Beatrice's switch into **lyrical verse and rhyming couplets** drops her witty shield completely, revealing heartfelt vulnerability and humility. A common trap is saying both scenes have the exact same comic effect simply because both involve orchard eavesdropping.",
+          "While Benedick's prose soliloquy leans into theatrical vanity and laughs, Beatrice's switch into **lyrical rhymed verse** drops her witty shield completely, revealing heartfelt vulnerability and humility. A common trap is saying both scenes have the exact same comic effect simply because both involve orchard eavesdropping.",
       },
       {
         id: "much-ado-about-nothing-m5-q10",
@@ -2014,7 +2014,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "beatrice-benedick-wit",
         question:
-          "Why do later enemies-to-lovers stories — from *Pride and Prejudice* to *10 Things I Hate About You* and *Anyone But You* — trace directly back to Beatrice and Benedick?",
+          "Why do later enemies-to-lovers stories — from *Pride and Prejudice* to *Anyone But You* (a loose modern retelling of this play) — echo Beatrice and Benedick?",
         options: [
           "They all feature an identical masked ball where a prince woos in disguise",
           "They all keep their romantic leads completely silent until the final chapter",

@@ -751,7 +751,7 @@ export const mcqPapers: Paper[] = [
           "Match that physical leap across white space to 'unfold her coat like wings'.",
         ],
         explanation:
-          "**Cross-stanza enjambment** leaves the verb *'let'* suspended on the edge of blank white space, literally enacting a breathless step into open air before stanza 2 catches the speaker on *'wings'*.",
+          "**Cross-stanza enjambment** leaves the verb *'let'* suspended on the edge of blank white space, literally enacting a breathless step into open air before stanza 2 catches her on *'wings'*.",
       },
       {
         id: "unseen-poetry-analysis-m2-q16",
@@ -1682,7 +1682,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "decoding-imagery-ambiguity",
         question:
-          "Read this unseen couplet about a limestone quarry:\n\n*Tight granite cracked, clipped sharp by iron picks;*\n*grey dust kicked upward from the fractured cliff.*\n\nWhich analytical comment links **sound patterns** cleanly to imagery without feature-spotting?",
+          "Read this unseen couplet about a granite quarry:\n\n*Tight granite cracked, clipped sharp by iron picks;*\n*grey dust kicked upward from the fractured cliff.*\n\nWhich analytical comment links **sound patterns** cleanly to imagery without feature-spotting?",
         options: [
           "The poet uses repeated 'c' and 'k' letters throughout both lines to make the stanza stand out nicely",
           "Staccato voiceless plosives (/k/, /t/, /p/) acoustically replicate steel chisels snapping brittle stone",
@@ -1818,7 +1818,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "unseen-structure-form",
         question:
-          "Read these public-domain opening lines from Wilfred Owen's *Exposure* (1917–18):\n\n*Our brains ache, in the merciless iced east winds that knive us . . .*\n*Wearied we keep awake because the night is silent . . .*\n*Low, drooping flares confuse our memory of the salient . . .*\n\nHow does Owen's use of **half-rhyme** (*silent / salient*, and *knive us / nervous*) reinforce trench warfare?",
+          "Read these public-domain opening lines from Wilfred Owen's *Exposure* (1917–18):\n\n*Our brains ache, in the merciless iced east winds that knive us . . .*\n*Wearied we keep awake because the night is silent . . .*\n*Low, drooping flares confuse our memory of the salient . . .*\n\nHow does Owen's use of **half-rhyme** (*silent / salient*) reinforce trench warfare?",
         options: [
           "Imperfect chimes suggest Owen struggled to find exact rhymes while drafting hurriedly in France",
           "Soft musical near-rhymes soothe the soldiers by promising comfortable sleep before morning",
@@ -1884,7 +1884,7 @@ export const mcqPapers: Paper[] = [
           "In Stanza 1 of an unseen poem about leaving a childhood island, the refrain reads: *\"The harbour lights burn steady gold.\"*\nIn the final stanza, as the ship pulls out to sea, it returns as: *\"The harbour lights burn distant gold.\"*\n\nHow should a top-band student analyse this **altered refrain**?",
         options: [
           "Call it simple repetition proving that the harbour lamps never switched off during the evening",
-          "Ignore the single altered adjective because seven out of eight words stayed identical",
+          "Ignore the single altered adjective because five out of six words stayed identical",
           "Zoom directly into the surgical swap from 'steady' to 'distant', showing anchoring warmth receding into bittersweet separation",
           "Claim the poet changed 'steady' to 'distant' merely to avoid repeating the exact same word twice",
         ],
@@ -1936,7 +1936,7 @@ export const mcqPapers: Paper[] = [
           "Notice how even the human speaker disappears from line 16.",
         ],
         explanation:
-          "Juxtaposing opening and closing frames exposes four surgical losses at once: communal *'We'* disappears altogether, colourful softness (*'bright cloth'*) yields to sparse autumnal sound (*'Dry acorns knock'*), and presence turns into an *'empty wooden bench'*. Summarising only isolated details misses how powerfully opening-to-closing symmetry traces the whole arc.",
+          "Juxtaposing opening and closing frames exposes three surgical losses at once: communal *'We'* disappears altogether, colourful softness (*'bright cloth'*) yields to sparse autumnal sound (*'Dry acorns knock'*), and presence turns into an *'empty wooden bench'*. Summarising only isolated details misses how powerfully opening-to-closing symmetry traces the whole arc.",
       },
       {
         id: "unseen-poetry-analysis-m5-q11",

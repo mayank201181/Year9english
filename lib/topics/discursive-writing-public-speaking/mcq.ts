@@ -672,7 +672,7 @@ export const mcqPapers: Paper[] = [
         question:
           "After delivering your final word at 2:58, what should you do in the **last two seconds** before stepping away?",
         options: [
-          "Blurtedly mutter 'Yeah, so… that’s it, thanks' while walking off mid-syllable.",
+          "Hurriedly mutter 'Yeah, so… that’s it, thanks' while walking off mid-syllable.",
           "Hold calm eye contact for one full beat so the final image resonates, then nod politely.",
           "Immediately ask the timekeeper aloud whether you stayed under three minutes.",
           "Shuffle your cue cards noisily into the microphone while exhaling with relief.",
@@ -1804,7 +1804,7 @@ export const mcqPapers: Paper[] = [
         question:
           'Compare two ways of making the same point about fast fashion onstage:\n- Version 1: *"Notwithstanding the considerable short-term retail affordability frequently highlighted by fast-fashion conglomerates, garment overproduction invariably precipitates severe ecological degradation alongside unsustainable municipal textile landfill accumulation."*\n- Version 2: *"Cheap shirts feel like a bargain at the till. Yet look past the price tag: every second, a truckload of unworn clothing heads straight to landfill."*\n\nWhy does **Version 2** outperform Version 1 in a live competition?',
         options: [
-          "Shorter rhythmic clauses and concrete imagery suit the ear because live listeners cannot scroll back to unpack 45-word sentences.",
+          "Shorter rhythmic clauses and concrete imagery suit the ear because live listeners cannot scroll back to unpack long, dense sentences.",
           "Public speaking competitions forbid referencing environmental data or economic trade-offs during the first two minutes.",
           "Version 2 removes every trace of Aristotelian Logos so the audience relies purely on emotional sympathy.",
           "Formal words like 'affordability' are grammatically incorrect whenever spoken aloud through a microphone.",
