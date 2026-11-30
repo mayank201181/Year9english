@@ -8,7 +8,7 @@ export const guide: TopicGuide = {
   summary:
     "Master short-story architecture, syntax pacing, dialogue subtext, and timed close reading of unseen prose extracts.",
   intro:
-    "A novel has three hundred pages to build a world; a short story has three pages to detonate one. When writers explore **power and conflict** in short fiction, every sentence must work twice as hard: opening *in media res*, tightening syntax as danger closes in, hiding coercion beneath polite dialogue, and landing a final revelation that forces you to reread the opening. In this topic, you will build **transferable analytical tools** that unlock *any* short story or unseen prose extract — whether it is a classroom set text or a cold exam passage.",
+    "A novel has three hundred pages to build a world; a short story has three pages to detonate one. When writers explore **power and conflict** in short fiction, every sentence must work twice as hard: opening *in medias res*, tightening syntax as danger closes in, hiding coercion beneath polite dialogue, and landing a final revelation that forces you to reread the opening. In this topic, you will build **transferable analytical tools** that unlock *any* short story or unseen prose extract — whether it is a classroom set text or a cold exam passage.",
   guide: [
     // =========================================================================
     // SECTION 1: short-story-architecture
@@ -20,7 +20,7 @@ export const guide: TopicGuide = {
         problem:
           "Compare two openings for a short story about a curfew checkpoint:\n\n**Opening A:** *Mira was fourteen years old. She lived in a grey apartment on Fourth Street with her grandmother. There had been a curfew in the city for two years after the council seized power. One rainy Tuesday, she walked toward the checkpoint carrying a tin of medicine.*\n\n**Opening B:** *\"Open the satchel.\" The officer's baton tapped once against the tin inside Mira's coat, and the street behind her went dead silent.*\n\nBefore reading further, ask yourself: **Which opening exerts tighter narrative economy, and what three facts does it force the reader to infer rather than be told?**",
         idea:
-          "**Opening B** drops the reader **in media res** (into the middle of the action). In twenty-two words, you infer (1) an unequal power hierarchy (the bare imperative *\"Open the satchel\"* and the baton), (2) hidden contraband or vulnerability (the concealed tin), and (3) collective fear (the street instantly falling silent). Short stories sacrifice long exposition so tension starts on line one.",
+          "**Opening B** drops the reader **in medias res** (into the middle of the action). In twenty-two words, you infer (1) an unequal power hierarchy (the bare imperative *\"Open the satchel\"* and the baton), (2) hidden contraband or vulnerability (the concealed tin), and (3) collective fear (the street instantly falling silent). Short stories sacrifice long exposition so tension starts on line one.",
       },
       body: `A great short story behaves like a compressed spring. Unlike a novel — which can trace multiple subplots over decades — short fiction relies on **narrative economy**: every object, gesture, and line of setting must earn its keep by advancing character, conflict, or theme.
 
@@ -30,7 +30,7 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
 
 | Stage | Purpose in Short Fiction | Power & Conflict Signal |
 |---|---|---|
-| **Exposition** | Establishes setting, stakes, and hierarchy — often compressed into a single paragraph or skipped via *in media res*. | Who holds authority? What rules govern this space? |
+| **Exposition** | Establishes setting, stakes, and hierarchy — often compressed into a single paragraph or skipped via *in medias res*. | Who holds authority? What rules govern this space? |
 | **Inciting Incident** | Disrupts the uneasy balance and forces a choice or confrontation. | An order is questioned, an object goes missing, or a boundary is crossed. |
 | **Rising Action** | Escalates pressure through obstacles, narrowing exits, and rising stakes. | Control tightens; psychological or physical resistance intensifies. |
 | **Climax** | The irreversible turning point where power shifts, shatters, or claims its victim. | A decisive act, confession, betrayal, or outburst. |
@@ -38,7 +38,7 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
 
 ### Three Hallmarks of Short-Story Craft
 
-1. **In Media Res Openings:** Starting mid-dialogue, mid-crisis, or mid-motion disorients the reader so they share the protagonist's vulnerability from sentence one.
+1. **In Medias Res Openings:** Starting mid-dialogue, mid-crisis, or mid-motion disorients the reader so they share the protagonist's vulnerability from sentence one.
 2. **Chekhov's Gun & Narrative Economy:** If a story mentions a brass key, a locked drawer, or a faded medal in paragraph one, it is almost never random decoration — expect it to return as a symbol of power or a catalyst at the climax.
 3. **Resonant Endings (Epiphany, Twist, Ambiguity):**
    - An **epiphany** is a sudden moment of painful self-awareness (as seen in the *example story* *The Necklace* by Guy de Maupassant, where ten years of poverty collapse into the realisation that the lost diamond necklace was fake).
@@ -46,7 +46,7 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
    - An **ambiguous ending** withholds neat closure so the moral conflict lingers in the reader's mind.
 
 > **Exam rule of thumb:** Whenever you analyse structure, compare the **opening equilibrium** with the **closing image**. Has power shifted hands, been exposed as an illusion, or tightened its grip into a bleak **cyclical structure**?`,
-      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Compressed Freytag pyramid for short stories showing in media res entry, long rising tension, sharp climax peak, and abrupt denouement">
+      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Compressed Freytag pyramid for short stories showing in medias res entry, long rising tension, sharp climax peak, and abrupt denouement">
   <rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)"/>
   <text x="280" y="26" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Short-Story Freytag Arc (Skewed for Tension)</text>
   <line x1="48" y1="205" x2="525" y2="205" stroke="var(--line)" stroke-width="2"/>
@@ -61,7 +61,7 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
   <circle cx="455" cy="168" r="6" fill="var(--good)"/>
   <circle cx="512" cy="178" r="6" fill="var(--ink)"/>
   <rect x="54" y="170" width="90" height="26" rx="6" fill="var(--surface-2)" stroke="var(--line)"/>
-  <text x="99" y="187" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">In Media Res</text>
+  <text x="99" y="187" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">In Medias Res</text>
   <text x="132" y="138" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink-2)">Inciting Incident</text>
   <text x="252" y="96" text-anchor="middle" font-size="11" font-weight="800" fill="var(--brand)">Extended Rising Action</text>
   <rect x="342" y="34" width="106" height="22" rx="6" fill="var(--bad)" opacity="0.16"/>
@@ -90,10 +90,10 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
             answer: {
               type: "text",
               accept: ["in media res", "in medias res"],
-              display: "in media res",
+              display: "in medias res",
             },
             solution:
-              "**In media res** (also spelled *in medias res*) means \"in the middle of things\" — plunging straight into dialogue or crisis to hook the reader immediately.",
+              "**In medias res** (often misspelled *in media res*) means \"in the middle of things\" — plunging straight into dialogue or crisis to hook the reader immediately.",
           },
         },
         {
@@ -111,7 +111,7 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
       ],
       keyPoints: [
         "Short stories achieve **narrative economy** by compressing exposition and letting concrete objects, gestures, and dialogue imply backstory.",
-        "**In media res** openings plunge readers directly into conflict, creating instant urgency and active inference.",
+        "**In medias res** openings plunge readers directly into conflict, creating instant urgency and active inference.",
         "Freytag's pyramid is typically **right-skewed** in short fiction: prolonged rising action leads to a late climax and a razor-sharp denouement.",
         "**Chekhov's Gun** reminds you that seemingly small opening details (a hidden letter, a chipped watch, a locked gate) almost always pay off structurally.",
         "Always inspect the **opening-to-ending shift**: cyclical endings imply entrapment, whereas epiphanies and twists force a sudden moral re-evaluation.",
@@ -491,7 +491,7 @@ Before writing a single essay sentence, invest **4 minutes** reading and marking
   learn: {
     flashcards: [
       {
-        front: "In media res",
+        front: "In medias res",
         back: "Latin for 'in the middle of things' — opening a story directly inside action, dialogue, or conflict without lengthy backstory.",
       },
       {
@@ -548,7 +548,7 @@ Before writing a single essay sentence, invest **4 minutes** reading and marking
       },
     ],
     mustKnow: [
-      "Explain why short stories compress exposition via *in media res* openings and Chekhov's Gun details.",
+      "Explain why short stories compress exposition via *in medias res* openings and Chekhov's Gun details.",
       "Map an unseen short story or extract onto Freytag's five stages and spot where tension peaks.",
       "Distinguish epiphany, twist, cyclical, and ambiguous endings — and link each to a theme of power or conflict.",
       "Explain how contrast between hypotactic (long) and paratactic (short) syntax controls pacing and tension.",
@@ -596,7 +596,7 @@ Before writing a single essay sentence, invest **4 minutes** reading and marking
       "Ignoring the ending of an unseen extract because you spent 25 minutes analysing only the first paragraph.",
       "Treating power as one-dimensional instead of tracking how power shifts, cracks, or meets subtle resistance.",
       "Assuming silence always means weakness rather than checking whether it is strategic defiance.",
-      "Confusing *in media res* (starting mid-action) with a *flashback* (jumping backward from the narrative present).",
+      "Confusing *in medias res* (starting mid-action) with a *flashback* (jumping backward from the narrative present).",
       "Forgetting to explain **contrast** — short sentences, silence, and violence hit hardest because of what comes immediately before them.",
     ],
     mnemonics: [
@@ -624,7 +624,7 @@ Before writing a single essay sentence, invest **4 minutes** reading and marking
         title: "Film Opening Cold Opens",
         emoji: "🎬",
         detail:
-          "Modern thrillers and prestige TV dramas open *in media res* before the title card for the exact same reason short stories do: to hook viewers into inferring stakes immediately.",
+          "Modern thrillers and prestige TV dramas open *in medias res* before the title card for the exact same reason short stories do: to hook viewers into inferring stakes immediately.",
       },
       {
         title: "Courtroom Cross-Examination",
@@ -668,14 +668,14 @@ Before writing a single essay sentence, invest **4 minutes** reading and marking
         url: "https://www.youtube.com/results?search_query=unseen+prose+extract+analysis+what+how+why+paragraphs",
       },
       {
-        title: "Freytag's Pyramid, In Media Res & Chekhov's Gun Explained",
+        title: "Freytag's Pyramid, In Medias Res & Chekhov's Gun Explained",
         channel: "TED-Ed Literature (YouTube Search)",
         url: "https://www.youtube.com/results?search_query=freytag+pyramid+in+medias+res+chekhov+gun+short+story",
       },
     ],
     formulas: [
       {
-        name: "In media res",
+        name: "In medias res",
         formula: "Opening directly mid-action or mid-dialogue, skipping slow exposition.",
         note: "Forces instant reader inference about stakes and power.",
       },

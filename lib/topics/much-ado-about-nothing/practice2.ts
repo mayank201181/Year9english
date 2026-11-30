@@ -212,7 +212,7 @@ export const morePapers: Paper[] = [
           "Shakespeare signals Beatrice's emotional turning point by stripping away her signature conversational prose in favour of structured rhyming verse, lending her confession musical warmth and vulnerability. Through rhetorical apostrophe, she directly bids goodbye to 'Contempt' and 'maiden pride' as though dismissing unwanted guests from the stage. Crucially, the falconry metaphor of 'taming my wild heart to thy loving hand' portrays her spirited nature without surrendering independence: Beatrice herself actively chooses to trust Benedick, encouraging the audience to admire both her sincerity and her agency.",
         markScheme: [
           {
-            point: "Analyses the form switch from prose to rhyming / blank verse signalling sincerity and vulnerability",
+            point: "Analyses the form switch from prose to rhymed verse signalling sincerity and vulnerability",
             keywords: ["prose", "verse", "rhym", "couplet", "vulnerab", "musical", "sincer"],
           },
           {

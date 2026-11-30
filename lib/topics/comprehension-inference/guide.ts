@@ -25,9 +25,9 @@ export const guide: TopicGuide = {
         "Every comprehension paper tests two distinct gears of reading: **explicit retrieval** (locating facts stated directly in the text) and **inference** (deducing unstated emotions, motives, relationships, or consequences from textual clues).\n\n" +
         "### The Two Gears of Reading\n" +
         "| Reading Gear | What It Asks You To Do | Signal Verbs in Questions | Common Trap |\n" +
-        "|---|---|---|---\n" +
+        "|---|---|---|---|\n" +
         "| **Explicit Retrieval** | Locate stated facts, figures, or reasons directly on the page | *List, identify, state, according to paragraph 2…* | Guessing from outside knowledge instead of checking the exact line |\n" +
-        "| **Deep Inference** | Deduce implied feelings, attitudes, motives, or subtext from clues | *What does this suggest / imply / reveal about…? Why might…?*\n | Merely paraphrasing the literal action without explaining the deeper implication |\n\n" +
+        "| **Deep Inference** | Deduce implied feelings, attitudes, motives, or subtext from clues | *What does this suggest / imply / reveal about…? Why might…?* | Merely paraphrasing the literal action without explaining the deeper implication |\n\n" +
         "### How to Build a Watertight Inference (ICE)\n" +
         "A high-band inference is never a wild guess — it is a logical deduction anchored to **micro-quotations** (1–4 key words woven smoothly into your own sentence):\n" +
         "1. **Imply (Claim):** State the precise unstated feeling, motive, or tension using tentative analytical verbs (*implies, suggests, hints, betrays, reveals*).\n" +

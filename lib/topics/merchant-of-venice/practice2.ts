@@ -694,8 +694,8 @@ export const morePapers: Paper[] = [
             keywords: ["purse", "person", "surety", "soul", "cyclical", "alone", "solitude"],
           },
           {
-            point: "Analyses the marital ring bond (Portia's ring prop, Act 4 aside, Act 5 ring trick asserting equal authority) and/or filial bond (Jessica / Leah's ring)",
-            keywords: ["ring", "aside", "homosocial", "equal", "leah", "turquoise", "jessica"],
+            point: "Analyses the marital ring bond (Portia's ring prop, Act 4 retort, Act 5 ring trick asserting equal authority) and/or filial bond (Jessica / Leah's ring)",
+            keywords: ["ring", "retort", "aside", "homosocial", "equal", "leah", "turquoise", "jessica"],
           },
           {
             point: "Integrates live stagecraft and physical props (knife, scales, rings) alongside embedded quotation",

@@ -127,9 +127,9 @@ Meanwhile, **male homosocial bonding** (soldiers trusting soldiers above women) 
       heading: "Beatrice & Benedick: The 'Merry War' & Prose vs Verse",
       discovery: {
         problem:
-          "Compare two moments from Beatrice:\n- **Act 1, Scene 1 (prose)**: *'I had rather hear my dog bark at a crow than a man swear he loves me.'*\n- **Act 3, Scene 1 (blank verse / rhymed lines)**: *'What fire is in mine ears? Can this be true? / Stand I condemned for pride and scorn so much? / Contempt, farewell! and maiden pride, adieu!'*\nWhat has changed in the **form** of her speech — and what does that shift tell the audience about her heart?",
+          "Compare two moments from Beatrice:\n- **Act 1, Scene 1 (prose)**: *'I had rather hear my dog bark at a crow than a man swear he loves me.'*\n- **Act 3, Scene 1 (rhymed verse)**: *'What fire is in mine ears? Can this be true? / Stand I condemned for pride and scorn so much? / Contempt, farewell! and maiden pride, adieu!'*\nWhat has changed in the **form** of her speech — and what does that shift tell the audience about her heart?",
         idea:
-          "In Act 1, Beatrice fights in punchy, conversational **prose**, using sharp comic imagery to keep love at arm's length. In Act 3, Scene 1, immediately after overhearing Hero and Ursula claim Benedick loves her, she switches into structured **verse** with **rhyming couplets** — signalling that her witty armour has cracked and genuine emotional vulnerability has taken over.",
+          "In Act 1, Beatrice fights in punchy, conversational **prose**, using sharp comic imagery to keep love at arm's length. In Act 3, Scene 1, immediately after overhearing Hero and Ursula claim Benedick loves her, she switches into structured **rhymed verse** (alternate rhyme closing on a couplet) — signalling that her witty armour has cracked and genuine emotional vulnerability has taken over.",
       },
       body: `Although Hero and Claudio drive the main plot, audiences have always fallen hardest for the subplot lovers: **Beatrice and Benedick**. Leonato famously calls their exchanges *'a kind of merry war'* where *'they never meet but there's a skirmish of wit between them'*.
 
@@ -143,7 +143,7 @@ Shakespeare crafts their banter with lightning-fast rhetorical precision:
 ### 2. Why prose dominates — and why verse matters
 Roughly **three-quarters** of *Much Ado About Nothing* is written in **prose**, an unusually high proportion for Shakespeare. Understanding when he breaks that pattern is a goldmine in Year 9 essays:
 - **Prose** (no regular metre or rhyme): used for Beatrice and Benedick's quick-fire wit, everyday social gossip, Benedick's self-mocking soliloquy in Act 2, Scene 3 (*'When I said I would die a bachelor, I did not think I should live till I were married'*), and Dogberry's malapropisms.
-- **Blank verse** (unrhymed **iambic pentameter** — 10 syllables per line in five unstressed/stressed beats: *da-DUM da-DUM da-DUM da-DUM da-DUM*) and **rhyming couplets**: reserved for heightened emotion, formal ceremony, or sudden sincerity — notably Beatrice's overheard-love soliloquy in Act 3, Scene 1 and the painful Church confrontation in Act 4, Scene 1.
+- **Blank verse** (unrhymed **iambic pentameter** — 10 syllables per line in five unstressed/stressed beats: *da-DUM da-DUM da-DUM da-DUM da-DUM*) and **rhymed verse**: reserved for heightened emotion, formal ceremony, or sudden sincerity — notably Beatrice's overheard-love soliloquy in Act 3, Scene 1 (alternate rhyme closing on a couplet) and the painful Church confrontation in Act 4, Scene 1.
 
 ### 3. The two gulling scenes (Act 2, Scene 3 & Act 3, Scene 1)
 Don Pedro's friends trick Benedick in the orchard (Act 2.3), and Hero and Ursula trick Beatrice in the very next scene (Act 3.1). Notice the deliberate **structural parallel** — and the **difference**:
@@ -181,7 +181,7 @@ Don Pedro's friends trick Benedick in the orchard (Act 2.3), and Hero and Ursula
       keyPoints: [
         "The **'merry war'** uses repartee, puns, stichomythia and martial metaphors to disguise mutual fascination as rivalry.",
         "**Prose** carries roughly 75% of the play, giving Beatrice and Benedick's dialogue rapid, realistic conversational energy.",
-        "Switching into **blank verse** or **rhyming couplets** (as in Beatrice's Act 3, Scene 1 soliloquy) signals heightened sincerity, ceremony or crisis.",
+        "Switching into **blank verse** or **rhymed verse** (as in Beatrice's Act 3, Scene 1 soliloquy, alternate rhyme closing on a couplet) signals heightened sincerity, ceremony or crisis.",
         "Benedick's prose soliloquy (Act 2.3) leans into self-deprecating comedy, whereas Beatrice's verse soliloquy (Act 3.1) reveals deeper emotional vulnerability.",
         "Through Beatrice's wit, Shakespeare subtly questions Elizabethan expectations that ideal women should remain quiet and submissive.",
       ],
@@ -468,7 +468,7 @@ Remember the **Golden Rules** of Year 9 Shakespeare essays:
       },
       {
         front: "What crucial form shift happens in Beatrice's gulling soliloquy (Act 3, Scene 1)?",
-        back: "She switches from witty **prose** to **blank verse and rhyming couplets** (*'Contempt, farewell! and maiden pride, adieu!'*), marking genuine emotional vulnerability.",
+        back: "She switches from witty **prose** to **rhymed verse**, alternate rhyme closing on a couplet (*'Contempt, farewell! and maiden pride, adieu!'*), marking genuine emotional vulnerability.",
       },
       {
         front: "What does Benedick say in Act 2, Scene 1 about the sharpness of Beatrice's wit?",

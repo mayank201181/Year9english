@@ -453,7 +453,7 @@ export const practice: TopicPractice = {
           question:
             "Compare how Shakespeare presents Benedick's reaction to being gulled (Act 2, Scene 3) with Beatrice's reaction (Act 3, Scene 1), focusing on literary form and tone.",
           hints: [
-            "Contrast prose in Act 2, Scene 3 with blank verse and rhyming couplets in Act 3, Scene 1.",
+            "Contrast prose in Act 2, Scene 3 with rhymed verse (alternate rhyme closing on a couplet) in Act 3, Scene 1.",
             "Contrast Benedick's comic rationalisation ('The world must be peopled') with Beatrice's emotional humility ('Contempt, farewell!').",
             "Explain why Shakespeare gives the two symmetrical scenes different emotional weights.",
           ],

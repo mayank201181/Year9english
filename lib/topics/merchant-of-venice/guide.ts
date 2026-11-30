@@ -338,7 +338,7 @@ Shakespeare structures the Trial Scene like a masterclass in dramatic suspense a
       body: `### 1. Competing bonds across Venice and Belmont
 Every major relationship in the play is tested by a **bond** — a promise that ties one person to another:
 - **Commercial bond (Shylock & Antonio)**: Written in ink and sealed by law, reducing human flesh to a quantifiable contract (*'an equal pound'*).
-- **Friendship bond (Antonio & Bassanio)**: Antonio risks his very life (*'my purse, my person, my extremest means'*) for Bassanio; even in Act 4, Scene 1, Bassanio cries he would sacrifice his own wife to save Antonio — prompting disguised Portia's dry **aside**: *'Your wife would give you little thanks for that!'*
+- **Friendship bond (Antonio & Bassanio)**: Antonio risks his very life (*'my purse, my person, my extremest means'*) for Bassanio; even in Act 4, Scene 1, Bassanio cries he would sacrifice his own wife to save Antonio — prompting disguised Portia's dry remark, heavy with **dramatic irony**: *'Your wife would give you little thanks for that!'*
 - **Marital bond (Portia's & Nerissa's rings)**: In Act 3, Scene 2, Portia gives Bassanio her ring as a binding pledge of loyalty. In Act 5, Scene 1, Portia uses the **ring trick** to reassert her equality in marriage, testing whether Bassanio values his wife's vow as highly as his male friendship — and Antonio once again steps in as *'surety'* (guarantor) for Bassanio's faithfulness.
 - **Family bond (Shylock & Jessica)**: Jessica declares *'Our house is hell'* and breaks her filial bond to elope with Christian Lorenzo — gaining romantic freedom in Belmont yet quietly sitting through Act 5's moonlight scene knowing her father has been destroyed.
 
@@ -396,19 +396,19 @@ Follow the **Tanglin Year 9 Drama Essay Checklist**:
       ],
       workedExamples: [
         {
-          title: "Analysing Portia's comic aside in Act 4, Scene 1",
+          title: "Analysing Portia's dry remark in Act 4, Scene 1",
           problem:
-            "In Act 4, Scene 1, Bassanio vows he would sacrifice his new wife to save Antonio, and disguised Portia replies: *'Your wife would give you little thanks for that, / If she were by, to hear you make the offer.'* What dramatic purposes does this **aside** serve?",
+            "In Act 4, Scene 1, Bassanio vows he would sacrifice his new wife to save Antonio, and disguised Portia replies: *'Your wife would give you little thanks for that, / If she were by, to hear you make the offer.'* What dramatic purposes does this dry remark serve?",
           steps: [
             "**WHAT**: Shakespeare uses brief comic relief to expose the clash between Bassanio's male friendship bond and his brand-new marriage vow.",
-            "**HOW**: Delivered as a dry **aside** packed with **dramatic irony** (only the audience and Nerissa know Balthasar *is* Portia), the conditional clause *'If she were by'* winks knowingly at spectators.",
+            "**HOW**: Spoken aloud to Bassanio and packed with **dramatic irony** (only the audience and Nerissa know Balthasar *is* Portia), the conditional clause *'If she were by'* winks knowingly at spectators.",
             "**WHY**: Structurally, this flicker of wry humour breaks unbearable courtroom tension and directly **foreshadows** Portia's Act 5 ring trick, where she teaches Bassanio never to take her lightly again.",
           ],
           answer:
-            "Portia's dry aside creates dramatic irony and brief comic relief, exposing the rivalry between Bassanio's friendship and marriage bonds while foreshadowing the Act 5 ring test.",
+            "Portia's dry remark creates dramatic irony and brief comic relief, exposing the rivalry between Bassanio's friendship and marriage bonds while foreshadowing the Act 5 ring test.",
           yourTurn: {
             question:
-              "What dramatic technique names a short remark spoken aloud by a character to the audience (like Portia's dry comment on Bassanio, or Shylock's *'I hate him for he is a Christian'*) that other characters on stage do not hear?",
+              "What dramatic technique names a short remark spoken aloud by a character to the audience (like Shylock's *'I hate him for he is a Christian'* in Act 1, Scene 3) that other characters on stage do not hear?",
             answer: {
               type: "text",
               accept: ["aside", "an aside"],
@@ -655,7 +655,7 @@ Follow the **Tanglin Year 9 Drama Essay Checklist**:
       },
       {
         name: "Aside",
-        formula: "A brief speech directed to the **audience** while other characters on stage cannot hear it (e.g. Shylock in Act 1.3; Portia in Act 4.1)",
+        formula: "A brief speech directed to the **audience** while other characters on stage cannot hear it (e.g. Shylock's *'I hate him for he is a Christian'* in Act 1.3)",
         note: "Reveals concealed motives and creates immediate dramatic irony.",
       },
       {

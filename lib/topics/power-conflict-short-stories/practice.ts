@@ -15,7 +15,7 @@ export const practice: TopicPractice = {
       answer: {
         type: "text",
         accept: ["in media res", "in medias res"],
-        display: "in media res",
+        display: "in medias res",
       },
       traps: [
         {
@@ -33,7 +33,7 @@ export const practice: TopicPractice = {
       ],
       solution: [
         "Opening directly inside an urgent command skips background exposition and plunges readers straight into conflict.",
-        "This structural technique is called **in media res** (also spelled *in medias res*).",
+        "This structural technique is called **in medias res** (often misspelled *in media res*).",
       ],
     },
     {
@@ -597,10 +597,10 @@ export const practice: TopicPractice = {
             "Explain how the 'forbidden map' and 'single match' foreshadow rising tension.",
           ],
           modelAnswer:
-            "The writer plunges the reader in media res with a stark public prohibition ('No lanterns after curfew'), compressing political oppression into four words while the verb 'tolled' adds ominous, funereal menace. Shifting immediately upstairs beneath 'three woollen blankets' builds claustrophobic spatial contrast between public enforcement and secret defiance. Finally, the 'single match' illuminating a 'forbidden map' functions as Chekhov's Gun, combining fragile light with dangerous disobedience to foreshadow imminent discovery.",
+            "The writer plunges the reader in medias res with a stark public prohibition ('No lanterns after curfew'), compressing political oppression into four words while the verb 'tolled' adds ominous, funereal menace. Shifting immediately upstairs beneath 'three woollen blankets' builds claustrophobic spatial contrast between public enforcement and secret defiance. Finally, the 'single match' illuminating a 'forbidden map' functions as Chekhov's Gun, combining fragile light with dangerous disobedience to foreshadow imminent discovery.",
           markScheme: [
             {
-              point: "Recognises the in media res opening or compressed exposition establishing immediate authority.",
+              point: "Recognises the in medias res opening or compressed exposition establishing immediate authority.",
               keywords: ["in media", "compress", "prohibition", "curfew", "econom", "tolled", "immediate"],
             },
             {

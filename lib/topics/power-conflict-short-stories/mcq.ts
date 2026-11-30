@@ -16,7 +16,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Read this unseen opening:\n\n*\"Sign the ledger before the bell rings,\" the overseer said, sliding the damp pen across Elena's knuckles.*\n\nWhich structural opening technique does the writer use here?",
         options: [
-          "In media res, plunging straight into a tense conflict without prior backstory",
+          "In medias res, plunging straight into a tense conflict without prior backstory",
           "Extended exposition, patiently describing the village history before any dialogue",
           "Flashforward narration, revealing the protagonist's fate ten years in advance",
           "Epistolary framing, opening through an official letter discovered in an archive",
@@ -27,7 +27,7 @@ export const mcqPapers: Paper[] = [
           "Think of the Latin phrase meaning 'in the middle of things'.",
         ],
         explanation:
-          "Starting directly inside an urgent demand (*'Sign the ledger'*) with zero introductory biography is **in media res**. Extended exposition would delay the action to explain setting and history first, whereas this line forces immediate inference about power.",
+          "Starting directly inside an urgent demand (*'Sign the ledger'*) with zero introductory biography is **in medias res**. Extended exposition would delay the action to explain setting and history first, whereas this line forces immediate inference about power.",
       },
       {
         id: "power-conflict-short-stories-m1-q02",
@@ -332,8 +332,8 @@ export const mcqPapers: Paper[] = [
           "Read this unseen two-paragraph opening:\n\n*Paragraph 1: The curfew siren wailed as I bolted the bakery shutters from inside.*\n*Paragraph 2: Six months earlier, before the border bridge closed, flour trucks still rolled down this hill every Tuesday.*\n\nHow do the two structural devices used across Paragraph 1 and Paragraph 2 differ?",
         options: [
           "Paragraph 1 is extended exposition while Paragraph 2 is an ironic epiphany",
-          "Paragraph 1 opens in media res while Paragraph 2 shifts into a flashback",
-          "Paragraph 1 is a flashback while Paragraph 2 opens in media res mid-crisis",
+          "Paragraph 1 opens in medias res while Paragraph 2 shifts into a flashback",
+          "Paragraph 1 is a flashback while Paragraph 2 opens in medias res mid-crisis",
           "Paragraph 1 uses cyclical structure while Paragraph 2 delivers the denouement",
         ],
         answerIndex: 1,
@@ -342,7 +342,7 @@ export const mcqPapers: Paper[] = [
           "Notice the clear temporal jump ('Six months earlier') starting Paragraph 2.",
         ],
         explanation:
-          "Paragraph 1 drops the reader directly into an urgent present crisis (**in media res**), whereas Paragraph 2 steps backward in time (*'Six months earlier'*), which is a **flashback**. A common student trap is confusing *in media res* (starting mid-action) with a *flashback* (jumping backward from the narrative present).",
+          "Paragraph 1 drops the reader directly into an urgent present crisis (**in medias res**), whereas Paragraph 2 steps backward in time (*'Six months earlier'*), which is a **flashback**. A common student trap is confusing *in medias res* (starting mid-action) with a *flashback* (jumping backward from the narrative present).",
       },
       {
         id: "power-conflict-short-stories-m1-q17",
@@ -1325,7 +1325,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "short-story-architecture",
         question:
-          "Read this unseen line one:\n\n*\"Wedge the radio coil behind the loose chimney brick — the patrol van just crossed the canal bridge!\"*\n\nWhy does starting **in media res** like this strengthen short-story craft?",
+          "Read this unseen line one:\n\n*\"Wedge the radio coil behind the loose chimney brick — the patrol van just crossed the canal bridge!\"*\n\nWhy does starting **in medias res** like this strengthen short-story craft?",
         options: [
           "It drops readers straight into urgent stakes, forcing active inference about danger and secrecy",
           "It gives readers three calm paragraphs of geographical detail before tension begins",
@@ -1338,7 +1338,7 @@ export const mcqPapers: Paper[] = [
           "Compare active reader inference against being spoon-fed slow background biography.",
         ],
         explanation:
-          "Opening **in media res** disorients the reader slightly so they share the characters' urgency and actively infer forbidden resistance (*radio coil*, *patrol van*) from line one. Students sometimes mistakenly think skipping backstory leaves readers confused rather than actively hooked.",
+          "Opening **in medias res** disorients the reader slightly so they share the characters' urgency and actively infer forbidden resistance (*radio coil*, *patrol van*) from line one. Students sometimes mistakenly think skipping backstory leaves readers confused rather than actively hooked.",
       },
       {
         id: "power-conflict-short-stories-m4-q03",
@@ -1611,7 +1611,7 @@ export const mcqPapers: Paper[] = [
           "Remember how one locked gate or faded ledger can stand in for a whole political system.",
         ],
         explanation:
-          "Like short stories, thriller cold opens and feature journalism leads open *in media res* or on a single loaded detail (a locked gate, a faded ledger) that immediately implies larger institutional conflict. Dumping abstract background history first breaks narrative economy and loses the audience's engagement.",
+          "Like short stories, thriller cold opens and feature journalism leads open *in medias res* or on a single loaded detail (a locked gate, a faded ledger) that immediately implies larger institutional conflict. Dumping abstract background history first breaks narrative economy and loses the audience's engagement.",
       },
       {
         id: "power-conflict-short-stories-m4-q16",

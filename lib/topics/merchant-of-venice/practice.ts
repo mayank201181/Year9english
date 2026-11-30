@@ -644,7 +644,7 @@ export const practice: TopicPractice = {
             "What structural term describes Shakespeare echoing Antonio's mysterious opening sadness (Act 1, Scene 1) with his solitary closing position among three paired couples (Act 5, Scene 1)?",
           answer: { type: "text", accept: ["cyclical structure", "cyclical", "circular structure", "circular"], display: "cyclical structure" },
           traps: [
-            { spec: { type: "text", accept: ["in media res", "flashback", "soliloquy"] }, feedback: "Looping the ending back to mirror the play's opening mood is **cyclical structure** (or circular structure)." },
+            { spec: { type: "text", accept: ["in medias res", "in media res", "flashback", "soliloquy"] }, feedback: "Looping the ending back to mirror the play's opening mood is **cyclical structure** (or circular structure)." },
           ],
           hints: [
             "Two words: the first comes from 'cycle' (returning to the start).",

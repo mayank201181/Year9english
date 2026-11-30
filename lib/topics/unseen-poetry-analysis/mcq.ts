@@ -677,7 +677,7 @@ export const mcqPapers: Paper[] = [
         question:
           "An unseen poem opens with: *\"Morning breaks bronze across the harbour crane\"* and closes twenty lines later with: *\"Evening folds slate around the silent crane.\"*\n\nWhich structural pattern frames the poem, and what mood shift does it trace?",
         options: [
-          "In media res dialogue moving from sudden anger into comic reconciliation",
+          "In medias res dialogue moving from sudden anger into comic reconciliation",
           "Fragmented list poetry jumping between unrelated industrial workplaces",
           "Heroic ballad stanzas celebrating mechanical inventions across three centuries",
           "Cyclical time framing tracing a shift from bright labour into subdued, quiet closure",

@@ -109,7 +109,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "setting-motif-structure",
         heading: "Setting, Pathetic Fallacy, Motif & Structural Shifts",
-        covers: "Microcosm settings, pathetic fallacy, recurring motifs and symbols; narrative structure (in media res, foreshadowing, flashback, cyclical endings, shifts in pace and focus).",
+        covers: "Microcosm settings, pathetic fallacy, recurring motifs and symbols; narrative structure (in medias res, foreshadowing, flashback, cyclical endings, shifts in pace and focus).",
       },
       {
         id: "analytical-essay-craft",
@@ -157,7 +157,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "short-story-architecture",
         heading: "Short-Story Architecture & Narrative Economy",
-        covers: "In media res openings, Freytag's pyramid (exposition, inciting incident, rising action, climax, denouement), economy of detail, epiphanies, and twist or ambiguous endings.",
+        covers: "In medias res openings, Freytag's pyramid (exposition, inciting incident, rising action, climax, denouement), economy of detail, epiphanies, and twist or ambiguous endings.",
       },
       {
         id: "tension-pacing-syntax",

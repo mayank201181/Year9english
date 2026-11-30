@@ -15,14 +15,14 @@ export const morePapers: Paper[] = [
         guideRef: "short-story-architecture",
         marks: 2,
         question:
-          "Read this unseen opening line:\n\n*\"Hand over the ration book before the whistle blows,\" the gatekeeper snapped, tapping the iron padlock against his boot.*\n\nExplain how the writer uses **in media res** and **narrative economy** to establish conflict right from sentence one. [2 marks]",
+          "Read this unseen opening line:\n\n*\"Hand over the ration book before the whistle blows,\" the gatekeeper snapped, tapping the iron padlock against his boot.*\n\nExplain how the writer uses **in medias res** and **narrative economy** to establish conflict right from sentence one. [2 marks]",
         hints: [
           "Explain how dropping straight into an urgent command skips slow background exposition and forces instant inference.",
           "Comment on how compact physical details ('ration book', 'iron padlock', 'snapped') compress setting, scarcity, and hierarchy into one line.",
         ],
         markScheme: [
           {
-            point: "Explains that opening in media res skips lengthy exposition to plunge the reader straight into urgent conflict and active inference.",
+            point: "Explains that opening in medias res skips lengthy exposition to plunge the reader straight into urgent conflict and active inference.",
             keywords: ["in media", "exposition", "plunge", "backstory", "infer", "urgent", "immediate"],
           },
           {
@@ -31,9 +31,9 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "By plunging directly into a blunt command, the writer opens in media res, skipping lengthy exposition and forcing the reader to infer urgent danger immediately. Through tight narrative economy, compact concrete details—the harsh verb 'snapped', the scarce 'ration book', and the menacing 'iron padlock'—compress authoritarian hierarchy and physical threat into a single opening sentence.",
+          "By plunging directly into a blunt command, the writer opens in medias res, skipping lengthy exposition and forcing the reader to infer urgent danger immediately. Through tight narrative economy, compact concrete details—the harsh verb 'snapped', the scarce 'ration book', and the menacing 'iron padlock'—compress authoritarian hierarchy and physical threat into a single opening sentence.",
         commonError:
-          "Merely translating 'in media res' as 'starts in the middle of the action' without explaining how compact objects like the padlock and ration book imply systemic control.",
+          "Merely translating 'in medias res' as 'starts in the middle of the action' without explaining how compact objects like the padlock and ration book imply systemic control.",
       },
       {
         id: "power-conflict-short-stories-p3-q02",

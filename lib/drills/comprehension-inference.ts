@@ -33,7 +33,7 @@ const TIMES = [
   "before dawn",
   "at midday",
   "after dusk",
-  "ten minutes early",
+  "just after sunrise",
   "on Friday afternoon",
 ];
 
@@ -118,7 +118,7 @@ const T2_SCENES: SceneTemplate[] = [
   },
   {
     build: (name, place, time) => ({
-      extract: `Although the debate at ${place} lasted two hours ${time}, ${name} did not raise a voice once; instead, ${name} closed the folder gently and waited until the shouting stopped.`,
+      extract: `Although the debate held ${time} at ${place} lasted two hours, ${name} did not raise a voice once; instead, ${name} closed the folder gently and waited until the shouting stopped.`,
       explicitClaim: `${name} did not raise a voice during the two-hour debate.`,
       inferenceClaim: `${name} commands calm authority without needing to shout.`,
       clue: "closing the folder gently and letting silence disarm the shouting",
@@ -227,6 +227,15 @@ const TONE_DETAILS = [
   "despite resident petitions",
   "before the morning rush",
   "across three neighbouring districts",
+];
+
+const URGENT_DEADLINES = [
+  "before next winter",
+  "within five years",
+  "before the next monsoon season",
+  "by the end of this decade",
+  "before another summer passes",
+  "within the next eighteen months",
 ];
 
 const REVERENT_PLACES = [
@@ -441,7 +450,7 @@ const CRAFT_TEMPLATES: CraftScenario[] = [
     accept: ["inclusive pronouns", "inclusive pronoun", "first-person plural"],
     tier: 2,
     build: (_name, issue, num) => ({
-      text: `A speech on ${issue} declares: “We share these ${num} kilometres of coastline; our habits today shape the world our younger siblings inherit.”`,
+      text: `A speech on ${issue} declares: “We share this problem and these ${num} neighbourhoods; our habits today shape the world our younger siblings inherit.”`,
       clue: "plural pronouns (‘We’, ‘our’) uniting speaker and listeners in shared ownership",
     }),
   },
@@ -677,7 +686,9 @@ export const drills: Drill[] = [
           ? rng.pick(TIMES)
           : t.tone === "nostalgic"
             ? rng.pick(PLACES)
-            : rng.pick(TONE_DETAILS);
+            : t.tone === "urgent"
+              ? rng.pick(URGENT_DEADLINES)
+              : rng.pick(TONE_DETAILS);
       const built = t.build(a, b);
       const promptTail =
         tier === 1
@@ -715,7 +726,7 @@ export const drills: Drill[] = [
     generate(rng: Rng, tier: 1 | 2 | 3) {
       const pool = CRAFT_TEMPLATES.filter((c) => c.tier <= tier);
       const item = rng.pick(pool);
-      const name = rng.pick(NAMES);
+      const name = rng.pick(NAMES.slice(0, 6));
       const issue = rng.pick(CRAFT_ISSUES);
       const num = rng.int(4, 38);
       const built = item.build(name, issue, num);
