@@ -175,7 +175,7 @@ export const paper: ExamPaper = {
       question:
         "In Elizabethan English, the title word *Nothing* in *Much Ado About Nothing* sounded nearly identical to another word meaning watching, eavesdropping, observing, and spreading gossip. Write that single word.",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["noting", "to note", "note"],
         display: "noting",
       },

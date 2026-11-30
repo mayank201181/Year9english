@@ -76,7 +76,7 @@ export const practice: TopicPractice = {
       guideRef: "deception-noting-hero",
       question:
         "In Elizabethan pronunciation, the word *'Nothing'* in the play's title punned on which six-letter verb meaning 'observing, eavesdropping or paying attention'?",
-      answer: { type: "text", accept: ["noting", "Noting"], display: "noting" },
+      answer: { type: "text", exact: true, accept: ["noting", "Noting"], display: "noting" },
       traps: [
         { spec: { type: "text", accept: ["spying", "gossip", "watching", "hearing"] }, feedback: "Right idea, but the title pun depends on a specific six-letter homophone of 'nothing'." },
       ],

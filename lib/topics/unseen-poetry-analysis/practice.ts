@@ -150,7 +150,7 @@ export const practice: TopicPractice = {
       traps: [
         {
           spec: { type: "text", accept: ["full rhyme", "perfect rhyme"] },
-          feedback: "Full rhymes chime cleanly ('light/night'); 'warm/worn' shares consonant framing while deliberately missing the exact chime.",
+          feedback: "Full rhymes chime cleanly ('light/night'); 'warm/worn' keeps the same opening sound and vowel but ends on a different consonant, deliberately missing the exact chime.",
         },
       ],
       hints: [

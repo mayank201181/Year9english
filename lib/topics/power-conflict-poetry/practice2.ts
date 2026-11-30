@@ -121,7 +121,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Shelley punctures the tyrant's boast through brutal structural deflation: the blunt three-word sentence and heavy caesura of 'Nothing beside remains.' instantly annihilates his grand imperative. Next, the oxymoron 'colossal Wreck' traps former greatness inside total ruin, mocking excessive pride. Finally, stretching 'boundless' desert emptiness across the final lines transfers infinite permanence away from the king onto indifferent nature, proving human empires are strictly temporary.",
         commonError:
-          "Quoting the boast and merely stating 'his statue broke' without analysing the abrupt caesura after 'despair!', the contradiction inside 'colossal Wreck', or nature's infinite scale.",
+          "Quoting the boast and merely stating 'his statue broke' without analysing the abrupt caesura after 'Nothing beside remains.', the contradiction inside 'colossal Wreck', or nature's infinite scale.",
       },
       {
         id: "power-conflict-poetry-p3-q05",
@@ -183,7 +183,7 @@ export const morePapers: Paper[] = [
           },
         ],
         modelAnswer:
-          "Blank verse is unrhymed iambic pentameter, maintaining a steady ten-syllable pulse without end-rhyme. Suddenly truncating that established rhythm down to 'Only ash.' leaves seven missing beats as an audible vacuum and stark white space, shocking the reader into stunned silence. Moreover, stripping the line down to two blunt words mirrors the complete devastation and bleak emptiness left behind after conflict.",
+          "Blank verse is unrhymed iambic pentameter, maintaining a steady ten-syllable pulse without end-rhyme. Suddenly truncating that established rhythm down to 'Only ash.' leaves seven missing syllables as an audible vacuum and stark white space, shocking the reader into stunned silence. Moreover, stripping the line down to two blunt words mirrors the complete devastation and bleak emptiness left behind after conflict.",
         commonError:
           "Confusing blank verse with free verse (claiming it has no metre), or saying only that 'the short line stands out' without linking the missing beats to shock and emptiness.",
       },
