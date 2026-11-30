@@ -205,7 +205,7 @@ export const guide: TopicGuide = {
           steps: [
             "**WHAT**: Shakespeare humanises Shylock by revealing tender devotion to his late wife that outweighs financial value.",
             "**HOW**: The nostalgic past tense (*'when I was a bachelor'*) softens his harsh voice, while the exotic **hyperbole** *'wilderness of monkeys'* stresses that emotional memory cannot be priced in ducats.",
-            "**WHY**: Placed right after Salanio mocks Shylock for equating *'my daughter'* with *'my ducats'*, this intimate line refutes the caricature of a soulless miser and deepens audience **pathos**.",
+            "**WHY**: Coming after Salanio's mocking report (Act 2, Scene 8) of Shylock equating *'my daughter'* with *'my ducats'*, this intimate line refutes the caricature of a soulless miser and deepens audience **pathos**.",
           ],
           answer:
             "Through nostalgic detail (*'of Leah'*) and hyperbole (*'wilderness of monkeys'*), Shakespeare shows Shylock treasures sentimental love above money, disrupting the greedy-usurer stereotype.",
@@ -233,7 +233,7 @@ Shakespeare structures the Trial Scene like a masterclass in dramatic suspense a
    > *'The quality of mercy is not strained; / It droppeth as the gentle rain from heaven / Upon the place beneath. It is twice blest: / It blesseth him that gives and him that takes.'*
    - Notice the **natural simile** (*'gentle rain from heaven'*): mercy is organic, freely given, and divinely sanctioned — contrasting sharply with the forced, dry rigidity of *'strained'* law.
    - Notice the **antithesis and repetition** (*'gives'* and *'takes'*, *'twice blest'*): mercy enriches both giver and receiver, elevating earthly power closest to God.
-3. **The dramatic reversal (*'no jot of blood'*)**: Just when Shylock cries *'A Daniel come to judgment!'* and steps forward with his knife, Portia halts him with an electrifying technicality:
+3. **The dramatic reversal (*'no jot of blood'*)**: Just when Shylock, who has already hailed her as *'A Daniel come to judgment!'*, cries *'A sentence! Come, prepare!'* and steps forward with his knife, Portia halts him with an electrifying technicality:
    > *'Tarry a little; there is something else. / This bond doth give thee here no jot of blood; / The words expressly are "a pound of flesh."'*
    By holding Shylock to the hyper-literal wording he himself demanded, Portia turns strict justice back against him.
 4. **The Alien Statute & uncomfortable aftermath**: Portia then invokes a Venetian law against any *'alien'* (foreigner/non-citizen) who threatens a Venetian citizen's life — confiscating Shylock's estate and placing his life at the Duke's mercy. Antonio's 'mercy' forces Shylock to sign his wealth to Lorenzo and Jessica and **'presently become a Christian'**. Shylock's quiet, broken exit — *'I am content… I pray you give me leave to go from hence; / I am not well'* — leaves audiences questioning whether the Christians actually practised the mercy Portia just preached!`,
@@ -491,7 +491,7 @@ Follow the **Tanglin Year 9 Drama Essay Checklist**:
       },
       {
         front: "What harsh penalties does the Venetian court impose on Shylock under the Alien Statute?",
-        back: "His wealth is confiscated (half to state, half in trust via Antonio for Lorenzo & Jessica) and Antonio demands he *'presently become a Christian'* — prompting his broken exit: *'I am not well.'*",
+        back: "His wealth is confiscated (by law half to Antonio and half to the state; Antonio asks the court to waive the state's half, keeps his own half in trust for Lorenzo, and makes Shylock will everything to Lorenzo & Jessica) and Antonio demands he *'presently become a Christian'* — prompting his broken exit: *'I am not well.'*",
       },
       {
         front: "What dramatic purpose does the **Act 5 ring trick** serve?",
@@ -588,7 +588,7 @@ Follow the **Tanglin Year 9 Drama Essay Checklist**:
       {
         title: "Post-Holocaust stage history",
         detail:
-          "Actors from Laurence Olivier and Al Pacino to Tracy-Ann Oberman (in the 2023 *Merchant of Venice 1936* London production) have continually re-staged the play to confront antisemitism and prejudice.",
+          "Actors from Laurence Olivier and Al Pacino to Tracy-Ann Oberman (in the 2023 *Merchant of Venice 1936* production, first staged at Watford Palace Theatre) have continually re-staged the play to confront antisemitism and prejudice.",
         emoji: "🎭",
       },
       {
@@ -606,7 +606,7 @@ Follow the **Tanglin Year 9 Drama Essay Checklist**:
       {
         title: "Financial credit & modern contracts",
         detail:
-          "The Duke's warning that breaking a foreign merchant's contract would destroy Venice's global trade trust mirrors how international finance still relies on impartial contract law.",
+          "Antonio's admission (Act 3, Scene 3) that the Duke cannot break a foreign merchant's contract without destroying Venice's global trade trust mirrors how international finance still relies on impartial contract law.",
         emoji: "📜",
       },
     ],

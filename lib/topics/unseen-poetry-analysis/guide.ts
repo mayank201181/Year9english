@@ -24,18 +24,18 @@ export const guide: TopicGuide = {
       },
       body: `The number-one mistake students make in the Year 9 End-of-Year unseen poetry test is **panic-hunting techniques on the very first read**. If you underline *alliteration* in line 2 before you know who is speaking or what is happening, your essay collapses into disconnected spotting. Instead, follow a calm **Two-Pass, 5-Minute Protocol**:
 
-### Pass 1 (Minutes 1–2): Read for Story, Speaker & Shift — Pen Down!
+### Pass 1 (Minutes 1–4): Read for Story, Speaker & Shift — Pen Down!
 
 Read the poem silently **at punctuation speed** (pause at full stops and dashes, NOT automatically at line ends). Answer four grounding questions:
 
 | Minute | Checkpoint | Questions to Ask Yourself |
 |---|---|---|
 | **Min 1** | **Title Clues** | Does the title name an object, time, place, or relationship? Does it create expectation that the ending confirms or undercuts? |
-| **Min 2a** | **Literal Situation** | What is *actually* happening on the surface? (A walk in winter? Packing a room? Remembering a grandparent?) Never leap to symbolism before nailing the literal story. |
-| **Min 2b** | **Speaker & Tone** | Who is speaking — and who is addressed? Name a **nuanced tone** (*wistful, defiant, rueful, tender, bitter, awestruck*) — never just *"sad"* or *"happy"*. |
-| **Min 3** | **The Volta (Turning Point)** | Where does the mood, tense, perspective, or speaker's attitude shift? Circle pivot words like **Yet, But, Until, Now, Still, Tonight, However**. |
+| **Min 2** | **Literal Situation** | What is *actually* happening on the surface? (A walk in winter? Packing a room? Remembering a grandparent?) Never leap to symbolism before nailing the literal story. |
+| **Min 3** | **Speaker & Tone** | Who is speaking — and who is addressed? Name a **nuanced tone** (*wistful, defiant, rueful, tender, bitter, awestruck*) — never just *"sad"* or *"happy"*. |
+| **Min 4** | **The Volta (Turning Point)** | Where does the mood, tense, perspective, or speaker's attitude shift? Circle pivot words like **Yet, But, Until, Now, Still, Tonight, However**. |
 
-### Pass 2 (Minutes 4–5): Read for Deeper Theme & Craft — Pen Up!
+### Pass 2 (Minute 5): Read for Deeper Theme & Craft — Pen Up!
 
 Now that you know the poem's emotional arc, pick up your pen:
 
@@ -275,7 +275,7 @@ Words carry two layers: **denotation** (plain dictionary meaning) and **connotat
       heading: "Analysing Structure, Stanzas & Ending Shifts",
       discovery: {
         problem:
-          "Compare two ways of laying out the exact same eighteen words:\n\n**Layout A (End-stopped):**\n*She packed his winter coat.*\n*She folded every scarf.*\n*She shut the brass clasp tight.*\n\n**Layout B (Enjambed + Caesura):**\n*She packed his winter coat and folded*\n*every scarf until the brass clasp*\n*clicked — then stood, unable to lift the case.*\n\nAsk yourself: **How do the line breaks (enjambment) and mid-line dash (caesura) in Layout B transform the speaker's emotional state compared with Layout A?**",
+          "Compare two ways of laying out the same moment:\n\n**Layout A (End-stopped):**\n*She packed his winter coat.*\n*She folded every scarf.*\n*She shut the brass clasp tight.*\n\n**Layout B (Enjambed + Caesura):**\n*She packed his winter coat and folded*\n*every scarf until the brass clasp*\n*clicked — then stood, unable to lift the case.*\n\nAsk yourself: **How do the line breaks (enjambment) and mid-line dash (caesura) in Layout B transform the speaker's emotional state compared with Layout A?**",
         idea:
           "Layout A's neat, **end-stopped** lines sound crisp, controlled, and emotionally sealed off. In Layout B, **enjambment** pushes the speaker hurriedly from line to line as if rushing to stay busy — until the sudden mid-line **caesura** (*'clicked — then stood'*) halts that momentum dead, exposing overwhelming grief the moment the task ends!",
       },
@@ -600,7 +600,7 @@ Before handing in your unseen essay, check that your paragraphs hit four examine
       },
       {
         wrong: "Never Write ❌: 'The speaker feels sad at the start and happy at the end.'",
-        right: "Write Instead ✅: 'The tone shifts from wistful, subdued longing in the opening quatrain to quiet, resolute defiance after the volta \"yet still\".'",
+        right: "Write Instead ✅: 'The tone shifts from wistful, subdued longing in the opening stanza to quiet, resolute defiance after the volta \"yet still\".'",
       },
       {
         wrong: "Never Write ❌: 'The poet uses sibilance to create a snake-like evil tone.' (when the poem is about gentle rain!)",

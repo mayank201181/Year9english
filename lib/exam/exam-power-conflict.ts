@@ -24,7 +24,7 @@ const SVG_COMPARE_WEAVE =
   '</svg>';
 
 const SVG_FREYTAG_SHORT =
-  '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of traditional exposition arc and compressed in media res short story arc">' +
+  '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of traditional exposition arc and compressed in medias res short story arc">' +
   '<rect x="4" y="4" width="552" height="242" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>' +
   '<text x="280" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="var(--ink)">Narrative Compression: Classic Arc vs Short-Story Hook</text>' +
   '<line x1="46" y1="196" x2="526" y2="196" stroke="var(--line)" stroke-width="1.5"/>' +
@@ -36,7 +36,7 @@ const SVG_FREYTAG_SHORT =
   '<circle cx="335" cy="62" r="6" fill="var(--bad)"/>' +
   '<circle cx="510" cy="124" r="5" fill="var(--brand)"/>' +
   '<g font-family="system-ui, -apple-system, sans-serif" font-size="10.5">' +
-  '<text x="122" y="96" text-anchor="middle" font-weight="700" fill="var(--brand)">In Media Res Start</text>' +
+  '<text x="122" y="96" text-anchor="middle" font-weight="700" fill="var(--brand)">In Medias Res Start</text>' +
   '<text x="122" y="170" text-anchor="middle" fill="var(--ink-2)">Slow Exposition (Dashed)</text>' +
   '<text x="335" y="48" text-anchor="middle" font-weight="700" fill="var(--bad)">Climax / Turning Point</text>' +
   '<text x="476" y="112" text-anchor="middle" font-weight="600" fill="var(--brand)">Open / Sharp Ending</text>' +
@@ -524,7 +524,7 @@ export const paper: ExamPaper = {
       difficulty: "warmup",
       diagram: SVG_FREYTAG_SHORT,
       question:
-        "Study the narrative arc diagram and read this short-story opening:\n\n'\"Drop the ledger,\" the inspector ordered, his palm already flat across the oak desk. Outside, the ferry horn sounded twice — my last boat off the island.'\n\nWhy does the writer begin *in media res* instead of spending three paragraphs explaining the narrator's childhood and job?",
+        "Study the narrative arc diagram and read this short-story opening:\n\n'\"Drop the ledger,\" the inspector ordered, his palm already flat across the oak desk. Outside, the ferry horn sounded twice — my last boat off the island.'\n\nWhy does the writer begin *in medias res* instead of spending three paragraphs explaining the narrator's childhood and job?",
       options: [
         "Because short stories are not allowed to include any dialogue in their opening lines.",
         "To plunge the reader straight into high-stakes conflict and urgent unanswered questions.",
@@ -538,7 +538,7 @@ export const paper: ExamPaper = {
       ],
       strategy: "Explain narrative economy in short-story openings.",
       explanation:
-        "Short stories operate under tight narrative economy. Opening *in media res* drops the reader directly into confrontation ('Drop the ledger') and ticking-clock peril ('my last boat'), forcing immediate curiosity about what is inside the ledger and whether the narrator will escape.",
+        "Short stories operate under tight narrative economy. Opening *in medias res* drops the reader directly into confrontation ('Drop the ledger') and ticking-clock peril ('my last boat'), forcing immediate curiosity about what is inside the ledger and whether the narrator will escape.",
     },
     {
       id: "exam-power-conflict-q17",
@@ -698,11 +698,11 @@ export const paper: ExamPaper = {
       hints: [
         "WHAT: Establish the sharp contrast between Voss's desire for rigid control and Nadia's silent dissent.",
         "HOW: Zoom in on Voss's simile ('neat as ledgers') and metallic diction ('cold ring of steel'), plus the natural image of 'wild jasmine' threading through the bolts.",
-        "WHY: Consider the structural punch of the final four-word sentence ('She did not report it.') and what it implies about the limits of authoritarian control.",
+        "WHY: Consider the structural punch of the final five-word sentence ('She did not report it.') and what it implies about the limits of authoritarian control.",
       ],
       strategy: "Pair single-word zoom with structural analysis of the closing sentence.",
       modelAnswer:
-        "The writer contrasts Magistrate Voss's rigid, dehumanising view of authority with fragile yet persistent signs of quiet resistance. First, metallic imagery in 'cold ring of steel' and the simile reducing people's homes to 'neat as ledgers' imply that Voss views ordinary citizens not as living communities, but as obedient numbers to be audited and contained from his elevated hillside perch. Conversely, Nadia acts as a subtle foil: noticing 'wild jasmine' already weaving through iron bolts introduces organic imagery suggesting that natural life and human resilience inevitably infiltrate artificial barriers. Finally, the abrupt, restrained four-word closing sentence—'She did not report it.'—withholds melodrama yet delivers a decisive shift, inviting the reader to admire how silent non-compliance can quietly subvert oppressive power from within.",
+        "The writer contrasts Magistrate Voss's rigid, dehumanising view of authority with fragile yet persistent signs of quiet resistance. First, metallic imagery in 'cold ring of steel' and the simile reducing people's homes to 'neat as ledgers' imply that Voss views ordinary citizens not as living communities, but as obedient numbers to be audited and contained from his elevated hillside perch. Conversely, Nadia acts as a subtle foil: noticing 'wild jasmine' already weaving through iron bolts introduces organic imagery suggesting that natural life and human resilience inevitably infiltrate artificial barriers. Finally, the abrupt, restrained five-word closing sentence—'She did not report it.'—withholds melodrama yet delivers a decisive shift, inviting the reader to admire how silent non-compliance can quietly subvert oppressive power from within.",
       markScheme: [
         {
           point: "Makes a clear conceptual claim contrasting Voss's controlling authority with Nadia's quiet subversion/resistance.",
@@ -718,7 +718,7 @@ export const paper: ExamPaper = {
         },
         {
           point: "Evaluates the structural impact of the stark short final sentence ('She did not report it.') and its effect on the reader.",
-          keywords: ["short sentence", "final sentence", "closing", "abrupt", "retrain", "restrain", "silent", "non-compliance", "reader"],
+          keywords: ["short sentence", "final sentence", "closing", "abrupt", "restrain", "silent", "non-compliance", "reader"],
         },
       ],
       commonError: "Describing what Voss and Nadia do without zooming into the connotations of 'ledgers', 'jasmine', or the clipped final sentence.",
@@ -772,7 +772,7 @@ export const paper: ExamPaper = {
       hints: [
         "Compare the opening long, multi-clause sentence with the abrupt clipped sentences that follow.",
         "Notice the sensory verbs and colours ('groaning plank', 'amber beam', 'black water') tightening the space around her.",
-        "Look closely at the one-word closing imperative/minor sentence 'Wait.' — what effect does it have on pacing?",
+        "Look closely at the one-word closing imperative sentence 'Wait.' — what effect does it have on pacing?",
       ],
       strategy: "Track how changing sentence lengths physically alter reading speed.",
       modelAnswer:
@@ -783,7 +783,7 @@ export const paper: ExamPaper = {
           keywords: ["multi-clause", "accumulat", "long sentence", "list", "prolong", "breathless", "build", "pace"],
         },
         {
-          point: "Analyses sharp contrast with the abrupt short sentences or one-word minor sentence ('Wait.') freezing momentum.",
+          point: "Analyses sharp contrast with the abrupt short sentences or one-word imperative sentence ('Wait.') freezing momentum.",
           keywords: ["short sentence", "fragment", "minor", "abrupt", "clipped", "halt", "freez", "stillness", "truncat"],
         },
         {

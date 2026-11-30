@@ -5,8 +5,8 @@ export const extras: TopicExtras = {
     "How can a writer stage a full coup, a moral collapse, or a chilling betrayal in fewer words than a weekend essay? Because in a short story, every comma, silence, and silver key is loaded like a spring.",
   didYouKnow: [
     "Edgar Allan Poe argued in 1842 that a true short story should be readable in a **single sitting** so nothing interrupts the 'unity of effect' — a rule thriller screenwriters still follow for TV cold opens.",
-    "Anton Chekhov's famous advice — *'If you say in the first chapter that there is a rifle hanging on the wall, in the second or third chapter it absolutely must go off'* — came from personal letters coaching young authors on cutting wasted detail.",
-    "Guy de Maupassant wrote over **300 short stories** in just one decade for Parisian daily newspapers, inventing the razor-sharp ironic twist ending because readers bought the next issue if the final line stunned them.",
+    "Anton Chekhov's famous advice — *'If you say in the first chapter that there is a rifle hanging on the wall, in the second or third chapter it absolutely must go off'* — is how a fellow writer recalled him putting it; Chekhov made the same point in letters coaching young authors on cutting wasted detail.",
+    "Guy de Maupassant wrote over **300 short stories** in just one decade for Parisian daily newspapers, perfecting the razor-sharp ironic twist ending because readers bought the next issue if the final line stunned them.",
     "Linguists studying courtroom cross-examinations find the exact same dialogue power tools you analyse in short fiction: **closed interrogatives**, **strategic interruptions**, and **bare commands**.",
     "Film editors often measure tension using **average shot length (ASL)** — shrinking from 10-second establishing shots to 1-second close-ups in climaxes, mirroring the exact prose shift from hypotaxis to parataxis.",
   ],
@@ -96,6 +96,6 @@ export const extras: TopicExtras = {
   history: {
     title: "How 19th-Century Newspaper Columns Invented Modern Short-Story Economy",
     story:
-      "In the late 1800s, explosive growth in weekly magazines and Parisian newspapers (*feuilletons*) gave writers like Anton Chekhov and Guy de Maupassant a strict mechanical constraint: **fit an entire human drama into two printed columns**. Chekhov began his career churning out razor-tight sketches to pay for medical school, cutting every superfluous adjective until a single trembling teacup or winter coat spoke volumes. That ruthless space limit forged the exact toolkit you study in Year 9 today — *in media res* openings, Chekhov's Gun motifs, charged dialogue subtext, and punchy ironic endings.",
+      "In the late 1800s, explosive growth in weekly magazines and Parisian newspapers (with their *feuilleton* fiction sections) gave writers like Anton Chekhov and Guy de Maupassant a strict mechanical constraint: **fit an entire human drama into two printed columns**. Chekhov began his career churning out razor-tight sketches to pay for medical school, cutting every superfluous adjective until a single trembling teacup or winter coat spoke volumes. That ruthless space limit forged the exact toolkit you study in Year 9 today — *in medias res* openings, Chekhov's Gun motifs, charged dialogue subtext, and punchy ironic endings.",
   },
 };

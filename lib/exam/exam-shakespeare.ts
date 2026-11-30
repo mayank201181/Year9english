@@ -118,7 +118,7 @@ export const paper: ExamPaper = {
         "Shakespeare often ends an important scene, riddle, or declaration with two consecutive lines whose final words rhyme—such as *'All that glisters is not gold; / Often have you heard that told.'* Name this two-word poetic device.",
       answer: {
         type: "text",
-        accept: ["rhyming couplet", "rhyming couplets", "heroic couplet", "couplet"],
+        accept: ["rhyming couplet", "rhyming couplets", "couplet"],
         display: "rhyming couplet",
       },
       traps: [
@@ -389,7 +389,7 @@ export const paper: ExamPaper = {
       ],
       strategy: "Combine WHAT–HOW–WHY single-word zoom with contextual insight.",
       modelAnswer:
-        "Shakespeare places Beatrice's fury at the emotional peak of the play to expose how patriarchal restrictions silence women when their honour is attacked. Her repeated cry of 'O that I were a man' uses anaphora and exclamatory rhythm to emphasise her rage and frustration at being legally and socially barred from fighting a duel herself. Furthermore, her tricolon of condemnation—'public accusation, uncovered slander, unmitigated rancour'—builds relentless momentum, stressing how Claudio weaponised public spectacle to destroy Hero. Finally, her visceral hyperbole to 'eat his heart in the market-place' clashes sharply with her bleak concluding antithesis between 'wishing' and 'grieving', highlighting that without male agency she must rely on Benedick to seek justice.",
+        "Shakespeare places Beatrice's fury at the emotional peak of the play to expose how patriarchal restrictions silence women when their honour is attacked. Her repeated cry of 'O that I were a man' uses repetition and exclamatory rhythm to emphasise her rage and frustration at being legally and socially barred from fighting a duel herself. Furthermore, her tricolon of condemnation—'public accusation, uncovered slander, unmitigated rancour'—builds relentless momentum, stressing how Claudio weaponised public spectacle to destroy Hero. Finally, her visceral hyperbole to 'eat his heart in the market-place' clashes sharply with her bleak concluding antithesis between 'wishing' and 'grieving', highlighting that without male agency she must rely on Benedick to seek justice.",
       markScheme: [
         {
           point: "Identifies Beatrice's frustration with patriarchal / gender powerlessness (unable to duel or defend Hero directly).",

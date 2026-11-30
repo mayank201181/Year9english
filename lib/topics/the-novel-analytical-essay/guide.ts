@@ -30,7 +30,7 @@ export const guide: TopicGuide = {
         "| **Free indirect discourse** | Third-person pronouns fused with a character's inner voice | Removes speech tags (*she thought*) so the character's frantic rhythm or snobbery bleeds straight into the narrator's prose. |\n\n" +
         "### Spotting an Unreliable Narrator\n" +
         "A narrator becomes **unreliable** when their account clashes with clues planted elsewhere in the text. Writers create unreliability in two main ways:\n" +
-        "- **Naive unreliability:** A young or sheltered narrator misunderstands adult cruelty, hypocrisy or danger (for instance, in the **example novel** *Great Expectations*, young Pip misreads the true source of his fortune; in the **example novel** *Animal Farm*, the trusting animals initially accept the pigs' altered commandments without question).\n" +
+        "- **Naive unreliability:** A young or sheltered narrator misunderstands adult cruelty, hypocrisy or danger (for instance, in the **example novel** *Great Expectations*, young Pip misreads the true source of his fortune; in the **example novel** *Animal Farm*, the third-person narration stays close to the trusting animals, who initially accept the pigs' altered commandments without question).\n" +
         "- **Biased or self-serving unreliability:** A narrator exaggerates, minimises guilt (*“I merely nudged him”*), or omits inconvenient details to protect their ego. Whenever the reader spots the gap between what the narrator *claims* and what the evidence *shows*, **dramatic irony** sparks to life.\n\n" +
         "> **Transferable Rule:** Never stop at naming the perspective (*“The writer uses first person”*). Always explain **what the lens reveals** AND **what it strategically hides**.",
       diagram:
@@ -407,7 +407,7 @@ export const guide: TopicGuide = {
       diagramCaption:
         "Every body paragraph anchors to the thesis, embeds brief evidence, zooms into one telling word, and explains the writer's broader purpose.",
       whyItWorks:
-        "Replacing long block quotes with embedded 2–4 word fragments leaves 75% of your paragraph free for analysis — which is where almost all Year 9 and GCSE Literature marks actually live.",
+        "Replacing long block quotes with embedded 1–5 word fragments leaves at least 70% of your paragraph free for analysis — which is where almost all Year 9 and GCSE Literature marks actually live.",
       keyPoints: [
         "Open with a **conceptual thesis** — an arguable claim about the writer's message, never *“In this essay I will...”*.",
         "**Embed micro-quotations** (1–5 words) smoothly inside your own sentence grammar.",

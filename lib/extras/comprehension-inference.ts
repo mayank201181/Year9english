@@ -3,8 +3,8 @@ import type { TopicExtras } from "../types.ts";
 export const extras: TopicExtras = {
   hook: "Two journalists can stand on the exact same pavement watching the exact same event — yet one headline makes you furious while the other makes you applaud. Reading between the lines turns you from a passive consumer into a sharp-eyed detective.",
   didYouKnow: [
-    "In 1974, psychologists Elizabeth Loftus and John Palmer showed participants the exact same car-crash film — changing a single verb from ‘contacted’ to ‘smashed’ made viewers estimate speeds nearly 25% higher and even misremember broken glass that never existed.",
-    "The word **sardonic** traces back to ancient Greek *Sardonios* — linked to a bitter Sardinian herb said to twist a eater’s face into a grim, mocking grin.",
+    "In 1974, psychologists Elizabeth Loftus and John Palmer showed participants the exact same car-crash film — changing a single verb from ‘contacted’ to ‘smashed’ made viewers estimate speeds nearly 30% higher and even misremember broken glass that never existed.",
+    "The word **sardonic** traces back to ancient Greek *Sardonios* — linked to a bitter Sardinian herb said to twist an eater’s face into a grim, mocking grin.",
     "Broadsheet editors routinely test **three to five competing headlines** on the same article within minutes of publishing to see which emotionally loaded verb attracts the most clicks.",
     "George Orwell’s famous 1946 essay *Politics and the English Language* warned that vague passive phrases and euphemisms are deliberately crafted to disguise harsh realities as polite routine.",
     "In cross-text synthesis exams, the single fastest mark-booster is planning **3 shared theme rows** before writing: students who plan by theme write shorter, sharper essays and score higher than students twice as wordy.",

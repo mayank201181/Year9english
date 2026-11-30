@@ -48,7 +48,7 @@ function genProtocolVolta(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       const second = rng.pick([
         `${pivot.toLowerCase()} tonight a warm lamp answers through the mist.`,
         `${pivot.toLowerCase()} pale green shoots keep lifting up the brick.`,
-        `${pivot.toLowerCase()} still the quiet doorway holds our echoed laugh.`,
+        `${pivot.toLowerCase()} the quiet doorway holds our echoed laugh.`,
       ]);
       return {
         prompt: `Read this unseen couplet:\n*${first}*\n*${second}*\n\nWhat five-letter Italian literary term names the emotional turning point signalled by *"${pivot.toLowerCase()}"*?`,
@@ -87,7 +87,7 @@ function genProtocolVolta(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       const titles = [
         `Before the ${season.charAt(0).toUpperCase() + season.slice(1)} Tide`,
         `Leaving ${place.replace(/^the /, "The ")}`,
-        `Notes Found Inside ${obj.replace(/^an? /, "A ")}`,
+        `Notes Found Inside ${obj.replace(/^a /, "A ").replace(/^an /, "An ")}`,
       ];
       const t = rng.pick(titles);
       return {
@@ -476,7 +476,7 @@ function genStructureForm(rng: Rng, tier: 1 | 2 | 3): DrillItem {
     case "half-rhyme": {
       const pair = rng.pick([
         { a: "home", b: "harm" },
-        { a: "warm", b: "worn" },
+        { a: "warm", b: "worm" },
         { a: "stone", b: "stain" },
         { a: "ground", b: "groaned" },
         { a: "light", b: "late" },

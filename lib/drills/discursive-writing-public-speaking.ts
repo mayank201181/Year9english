@@ -21,7 +21,7 @@ const DEBATE_ISSUES = [
 
 const SPEAKERS = [
   "a marine biologist",
-  "a Year 9 Eco-Council lead",
+  "a veteran Eco-Council adviser",
   "a paediatric sleep doctor",
   "a civil transport engineer",
   "a community librarian",
@@ -84,7 +84,7 @@ const RHETORIC_ITEMS: RhetoricSpec[] = [
     trapWrong: ["antithesis", "hypophora"],
     trapMsg: "Focus on the exact opening phrase repeated at the start of consecutive clauses — that repetition is anaphora.",
     build: (issue, _speaker, num) => ({
-      quote: `We owe our peers honest debate on ${issue}. We owe our peers space to test ${num} bold solutions. We owe our peers the courage to act.`,
+      quote: `We owe our peers honest debate on ${issue}. We owe our peers space to test ${num} bold solutions. We owe our peers the courage to act. We owe our peers nothing less.`,
       clue: "repeating 'We owe our peers' at the start of consecutive sentences",
     }),
   },
@@ -229,7 +229,7 @@ const DISCURSIVE_MOVES: DiscursiveScenario[] = [
     move: "fence-sitting",
     accept: ["fence-sitting", "fence sitting", "non-conclusion"],
     build: (issue, place) => ({
-      excerpt: `Final paragraph on ${issue} at ${place}: “In conclusion, ${issue} has both pros and cons on either side, so everyone will just have to make up their own mind.”`,
+      excerpt: `Final paragraph on ${issue} at ${place}: “In conclusion, the debate over ${issue} has both pros and cons on either side, so everyone will just have to make up their own mind.”`,
       clue: "refusing to evaluate or reach a reasoned judgement with an empty ‘pros and cons’ cliché",
     }),
   },

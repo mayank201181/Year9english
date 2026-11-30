@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "In the first printed 1600 Quarto of *Much Ado About Nothing*, the character names **'Kemp'** and **'Cowley'** accidentally appear instead of **Dogberry** and **Verges** — proving Shakespeare wrote Dogberry specifically for **Will Kemp**, the Lord Chamberlain's Men's star clown!",
     "Roughly **72–75% of the play is written in prose**, the highest prose ratio of any Shakespeare play except *The Merry Wives of Windsor* — which makes Beatrice's sudden leap into rhyming verse in Act 3, Scene 1 electric on stage.",
     "In Elizabethan pronunciation, **'nothing'** and **'noting'** were pronounced almost identically (*NOH-ting*), so theatregoers heard a double pun in the title before a single actor even walked onto the stage.",
-    "Beatrice's explosive Act 4, Scene 1 line **'O God, that I were a man!'** carried an extra wink at the Globe Theatre in 1599: because women were banned from the English stage, Beatrice was being played by a **teenage boy actor**!",
+    "Beatrice's explosive Act 4, Scene 1 line **'O God, that I were a man!'** carried an extra wink on the Elizabethan stage in 1599: because women were banned from the English stage, Beatrice was being played by a **teenage boy actor**!",
     "The word **malapropism** was not coined until 1775 (named after Mrs Malaprop in Richard Brinsley Sheridan's *The Rivals*), meaning Shakespeare invented Dogberry's hilariously mangled vocabulary more than 175 years before the term even existed.",
   ],
   activities: [
@@ -105,6 +105,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Will Kemp, the Missing Clown & the 1600 Quarto Clue",
     story:
-      "When *Much Ado About Nothing* premiered around 1598–1599, Shakespeare's theatre company — the Lord Chamberlain's Men — boasted England's most famous physical comedian, **Will Kemp**. Shakespeare tailored Constable Dogberry's pompous strut and verbal muddles specifically for Kemp's boisterous crowd-pleasing style. Remarkably, when the play was printed in 1600 directly from Shakespeare's own working manuscript ('foul papers'), the typesetter accidentally printed **'Kemp'** instead of 'Dogberry' and **'Cowley'** (actor Richard Cowley) instead of 'Verges' in Act 4, Scene 2! Soon afterwards, Kemp left the company and danced a famous 100-mile Morris dance from London to Norwich in nine days — leaving behind Dogberry as Shakespeare's lasting monument to comic subversion.",
+      "When *Much Ado About Nothing* premiered around 1598–1599, Shakespeare's theatre company — the Lord Chamberlain's Men — boasted England's most famous physical comedian, **Will Kemp**. Shakespeare tailored Constable Dogberry's pompous strut and verbal muddles specifically for Kemp's boisterous crowd-pleasing style. Remarkably, when the play was printed in 1600 directly from Shakespeare's own working manuscript ('foul papers'), the typesetter accidentally printed **'Kemp'** instead of 'Dogberry' and **'Cowley'** (actor Richard Cowley) instead of 'Verges' in Act 4, Scene 2! Kemp had in fact already left the company in 1599, and he danced a famous 100-mile Morris dance from London to Norwich in nine days — leaving behind Dogberry as Shakespeare's lasting monument to comic subversion.",
   },
 };

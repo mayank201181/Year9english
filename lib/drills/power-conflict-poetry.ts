@@ -185,7 +185,7 @@ export const drills: Drill[] = [
         `Soft searchlights slid secretly across ${setting}.`,
         `Still shadows stalked silently beside ${setting}.`,
       ]);
-      const oxyPhrase = rng.pick(["cruel mercy", "violent silence", "deafening hush", "brittle peace", "colossal wreck"]);
+      const oxyPhrase = rng.pick(["cruel mercy", "violent silence", "deafening hush", "savage peace", "colossal wreck"]);
       const halfPair = rng.pick([
         { a: "cold", b: "killed" },
         { a: "flash", b: "flesh" },

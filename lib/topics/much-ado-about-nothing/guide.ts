@@ -120,7 +120,7 @@ Meanwhile, **male homosocial bonding** (soldiers trusting soldiers above women) 
         },
       ],
       thinkDeeper:
-        "Don Pedro generously offers to woo Hero in disguise for Claudio in Act 2, Scene 1. Is Don Pedro being a loyal friend, or does his habit of controlling other people's love lives mirror Don John's manipulation more closely than Messina realises?",
+        "Don Pedro generously offers in Act 1, Scene 1 to woo Hero in disguise for Claudio (and does so at the masked ball in Act 2, Scene 1). Is Don Pedro being a loyal friend, or does his habit of controlling other people's love lives mirror Don John's manipulation more closely than Messina realises?",
     },
     {
       id: "beatrice-benedick-wit",
@@ -341,7 +341,7 @@ At the very altar where a comedy should celebrate marriage, Claudio unleashes a 
 Master Constable **Dogberry** (originally written for Shakespeare's famous comic clown, Will Kemp) is far more than slapstick filler:
 - **Malapropism**: hilariously misusing a similar-sounding word with the opposite or absurd meaning — e.g. *'comparisons are odorous'* (for *odious*), *'condemned into everlasting redemption'* (for *damnation*), *'comprehend all vagrom men'* (for *apprehend vagrant*).
 - **Comic relief**: Placing Dogberry's ludicrous interrogation in **Act 4, Scene 2** right after the harrowing Church Scene lets the audience breathe while reassuring us that Hero's innocence *will* be proved.
-- **Dramatic irony**: In **Act 3, Scene 5**, Dogberry actually arrives at Leonato's house *before the wedding* with the prisoners! Because Leonato is too impatient to listen through Dogberry's pompous rambling, he dismisses him — meaning the entire Church catastrophe could have been prevented in two minutes.
+- **Dramatic irony**: In **Act 3, Scene 5**, Dogberry actually arrives at Leonato's house *before the wedding* with news of the arrests! Because Leonato is too impatient to listen through Dogberry's pompous rambling, he dismisses him — meaning the entire Church catastrophe could have been prevented in two minutes.
 - **Social satire**: Shakespeare gently mocks aristocratic arrogance. The supposedly brilliant nobles fall for obvious tricks, whereas humble working-class watchmen catch the villain simply by listening quietly in the dark.
 
 ### 2. Writing a top-band Year 9 Shakespeare extract essay (WHAT–HOW–WHY)
@@ -434,14 +434,14 @@ Remember the **Golden Rules** of Year 9 Shakespeare essays:
             "Improve this weak Year 9 sentence: *'In Act 3 Scene 5 Dogberry talks too much so Leonato tells him to go away and this makes the audience want to read on.'*",
           steps: [
             "**Diagnose flaws**: It retells plot, names no method, embeds no quote, and uses the banned generic phrase *'makes the audience want to read on'*.",
-            "**Apply WHAT–HOW–WHY**: *Shakespeare intensifies **dramatic irony** in Act 3, Scene 5 by contrasting Leonato's aristocratic impatience with Dogberry's pompous **malapropisms**. When Leonato dismissively snaps that Dogberry is 'tedious' and leaves him to 'examine' the prisoners alone, the curt **imperative** exposes how class snobbery blinds Messina's ruler. Watching from the theatre, the audience feels acute frustration because we already know Borachio's confession could save Hero from humiliation in the very next scene.*",
+            "**Apply WHAT–HOW–WHY**: *Shakespeare intensifies **dramatic irony** in Act 3, Scene 5 by contrasting Leonato's aristocratic impatience with Dogberry's pompous **malapropisms**. When Leonato dismissively snaps that Dogberry is 'tedious' and leaves him to take the prisoners' 'examination' himself, the curt **imperative** exposes how class snobbery blinds Messina's ruler. Watching from the theatre, the audience feels acute frustration because we already know Borachio's confession could save Hero from humiliation in the very next scene.*",
           ],
           answer:
             "Replace plot summary and generic effect statements with Shakespeare's craft, embedded short quotes, named dramatic irony, and a specific audience emotion (frustration/dread).",
         },
       ],
       thinkDeeper:
-        "Why does Dogberry beg the Sexton to *'write me down an ass'* in Act 4, Scene 2 — and how does his obsession with what is *written* or *spoken* about his status secretly mirror the exact same obsession with reputation held by Claudio and Leonato?",
+        "Why does Dogberry wish the departed Sexton were still there to *'write me down an ass'* in Act 4, Scene 2 — and how does his obsession with what is *written* or *spoken* about his status secretly mirror the exact same obsession with reputation held by Claudio and Leonato?",
     },
   ],
   learn: {

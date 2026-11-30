@@ -194,7 +194,7 @@ const T3_SCENES: SceneTemplate[] = [
   {
     build: (name, place, time) => ({
       extract: `Local elders at ${place} warned ${time} that the northern road floods after heavy rain; ${name} consulted a headquarters spreadsheet instead and scheduled deliveries for noon, losing two vans by one o’clock.`,
-      explicitClaim: `Two delivery vans were lost by one o’clock on the northern road.`,
+      explicitClaim: `Two delivery vans were lost by one o’clock.`,
       inferenceClaim: `${name}’s overconfidence in desk data caused a preventable blunder by ignoring local expertise.`,
       clue: "dismissing local elders for a headquarters spreadsheet right before disaster",
       whyInference: "hubris and poor judgement are implied by the causal contrast",
@@ -405,7 +405,7 @@ const CRAFT_TEMPLATES: CraftScenario[] = [
     accept: ["direct address", "second person", "second-person address"],
     tier: 1,
     build: (_name, issue, num) => ({
-      text: `A column on ${issue} warns: “Before you blame distant ministers, check the ${num} disposable items sitting inside your own school bag today.”`,
+      text: `A column on ${issue} warns: “You may blame distant ministers, but there are ${num} disposable items sitting inside your own school bag today.”`,
       clue: "second-person pronouns (‘you’, ‘your’) pulling the reader straight into accountability",
     }),
   },
@@ -423,7 +423,7 @@ const CRAFT_TEMPLATES: CraftScenario[] = [
     accept: ["imperative", "imperative verb", "command"],
     tier: 1,
     build: (_name, issue, num) => ({
-      text: `A campaign leaflet on ${issue} ends: “Put down the phone for ${num} minutes tonight and notice what is happening outside your window.”`,
+      text: `A campaign leaflet on ${issue} ends: “Put down the phone for ${num} minutes tonight and notice what is happening outside the window.”`,
       clue: "a direct command verb (‘Put down’, ‘notice’) urging immediate reader action",
     }),
   },

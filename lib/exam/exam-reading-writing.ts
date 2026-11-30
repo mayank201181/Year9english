@@ -768,7 +768,7 @@ export const paper: ExamPaper = {
       question:
         "Read this short unseen poem titled *Typhoon Beacon*:\n\n'The concrete tower braces its white ribs\nagainst the fists of black, relentless foam;\nits sweeping beam slices the drowning dark\nto stitch lost trawlers safely back to home.'\n\nUsing WHAT–HOW–WHY, analyse how the poet contrasts **violent conflict imagery** with **imagery of care and protection**. (3 marks)",
       hints: [
-        "Zoom into personified violence in lines 1–2: 'braces its white ribs', 'fists of black, relentless foam', and 'drowning dark'.",
+        "Zoom into personified violence in lines 1–3: 'braces its white ribs', 'fists of black, relentless foam', and 'drowning dark'.",
         "Contrast that violent semantic field with the gentle domestic repair verb 'stitch' in line 4.",
         "Explain WHY the poet pairs martial conflict with mending: how does it redefine quiet endurance and rescue?",
       ],

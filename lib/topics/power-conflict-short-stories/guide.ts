@@ -70,7 +70,7 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
   <text x="486" y="196" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Twist / Epiphany</text>
 </svg>`,
       diagramCaption:
-        "Short stories compress exposition and extend rising action so the climax hits late and the denouement lingers.",
+        "Short stories compress exposition and extend rising action so the climax hits late and the denouement stays brief.",
       workedExamples: [
         {
           title: "Analysing Narrative Economy in an Unseen Opening",
@@ -198,12 +198,12 @@ Gustav Freytag mapped dramatic narrative onto five stages, yet short-story write
           problem:
             "Analyse this unseen extract:\n\n*For twenty minutes the hearing room smelled only of floor polish and wet wool while the clerk sorted beige folders into tidy, identical stacks. Then the door slammed. Boots, clipboards, radios, cold air — and the warden stood behind Devon's chair.*\n\nHow does the writer build tension through **pacing and syntax**?",
           steps: [
-            "**Spot the opening pace:** The first sentence is twenty-five words long, built on calm sensory details (*\"floor polish and wet wool\"*) and monotonous order (*\"tidy, identical stacks\"*), lulling the reader into institutional boredom.",
+            "**Spot the opening pace:** The first sentence is twenty-four words long, built on calm sensory details (*\"floor polish and wet wool\"*) and monotonous order (*\"tidy, identical stacks\"*), lulling the reader into institutional boredom.",
             "**Identify the syntactic rupture:** A four-word simple sentence (*\"Then the door slammed.\"*) shatters that calm, mirroring an abrupt intrusion of authority.",
             "**Zoom in on listing and punctuation:** The **asyndetic list** (*\"Boots, clipboards, radios, cold air\"*) removes conjunctions so sights and sounds collide simultaneously, reducing the guards to impersonal instruments of power before the **dash** lands on the warden's looming position *\"behind Devon's chair\"*.",
           ],
           answer:
-            "The writer lulls the reader with a slow, twenty-five-word opening before rupturing the calm with a blunt four-word sentence, an overwhelming asyndetic list of authority objects, and a dash that exposes Devon's vulnerability.",
+            "The writer lulls the reader with a slow, twenty-four-word opening before rupturing the calm with a blunt four-word sentence, an overwhelming asyndetic list of authority objects, and a dash that exposes Devon's vulnerability.",
           yourTurn: {
             question:
               "What term describes placing short, stark clauses side by side without subordinating conjunctions (e.g., 'The gate locked. The lights died. Nobody spoke.')?",
@@ -368,7 +368,7 @@ Top-band Year 9 essays never treat power as static. Watch for moments when the *
 
 ### The 4-Minute Unseen Prose Annotation Protocol
 
-Before writing a single essay sentence, invest **4 minutes** reading and marking the extract across **three beats**:
+Before writing a single essay sentence, invest **4 minutes** reading and marking the extract in **four passes**:
 
 1. **Minute 1 — Whole-Extract Arc (Start → Middle → End):** Read once without a pen. Ask: *Who holds power at the start? Where is the turning point? How has the mood or power balance shifted by the final line?*
 2. **Minute 2 — Structure & Pacing Pass:** Bracket the **opening**, **pivot**, and **closing** lines. Mark any sudden sentence-length drops, focal zooms, or dialogue interruptions.
@@ -562,7 +562,7 @@ Before writing a single essay sentence, invest **4 minutes** reading and marking
     misconceptions: [
       {
         wrong: "Never Write ❌: 'The writer uses short sentences to speed up the pace and create tension.'",
-        right: "Write Instead ✅: 'By pivoting from a calm 24-word opening into abrupt paratactic fragments (\"One tread. Two.\"), the writer fractures narrative time to mimic the protagonist's racing pulse.'",
+        right: "Write Instead ✅: 'By pivoting from a calm 14-word opening into abrupt paratactic fragments (\"One tread. Two.\"), the writer fractures narrative time to mimic the protagonist's racing pulse.'",
       },
       {
         wrong: "Never Write ❌: 'This quote makes the reader want to read on.'",

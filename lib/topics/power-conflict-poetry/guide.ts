@@ -301,7 +301,7 @@ export const guide: TopicGuide = {
         "Why can **sibilance** (`s` sounds) create soothing calm in a lullaby, yet menacing cruelty in a poem about war or tyranny?",
       workedExamples: [
         {
-          title: "Analysing Semantic Fields & Personification",
+          title: "Analysing Similes & Sound Texture",
           problem:
             "Read these lines from the **example poem** *Dulce et Decorum Est* by Wilfred Owen:\n\n*“Bent double, like old beggars under sacks, / Knock-kneed, coughing like hags, we cursed through sludge...”*\n\nHow do Owen's similes and sound choices dismantle wartime propaganda?",
           steps: [

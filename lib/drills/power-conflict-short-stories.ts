@@ -30,15 +30,15 @@ function genArchitecture(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       ]);
       return {
         prompt: `A short story opens on line one with:\n*${cmd} ${auth} ordered as ${hero} backed against the wall of ${place}.*\n\nName the Latin structural technique of starting straight inside the conflict without slow background setup.`,
-        answer: { type: "text", accept: ["in media res", "in medias res"], display: "in media res" },
+        answer: { type: "text", accept: ["in media res", "in medias res"], display: "in medias res" },
         hint: "A three-word Latin phrase meaning 'in the middle of things'.",
         traps: [
-          { spec: { type: "text", accept: ["flashback"] }, feedback: "A flashback jumps backward from a narrative present; opening straight into action on line one is in media res." },
+          { spec: { type: "text", accept: ["flashback"] }, feedback: "A flashback jumps backward from a narrative present; opening straight into action on line one is in medias res." },
           { spec: { type: "text", accept: ["exposition"] }, feedback: "Exposition gives slow background setup; this line deliberately skips exposition." },
         ],
         solution: [
           "Opening directly mid-command without backstory drops the reader straight into high-stakes tension.",
-          "This technique is **in media res** (also spelled *in medias res*).",
+          "This technique is **in medias res** (often misspelled *in media res*).",
         ],
       };
     }
@@ -115,7 +115,7 @@ function genArchitecture(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       const payoff = rng.pick([
         `unlocks the sealed archive to expose ${auth}'s fraud`,
         `signals the workers across ${place} to lay down their tools`,
-        `becomes the decisive evidence that overturns ${auth}'s verdict`,
+        `supplies the decisive evidence that overturns ${auth}'s verdict`,
       ]);
       return {
         prompt: `In paragraph one, the narrator briefly mentions ${obj} resting beside the door of ${place}. At the climax, ${hero} uses that exact object and ${payoff}.\n\nName the two-word structural principle of planting an early object that must pay off later.`,
@@ -250,7 +250,7 @@ function genPacingSyntax(rng: Rng, tier: 1 | 2 | 3): DrillItem {
     }
     case "hypotaxis": {
       const sub = rng.pick([
-        `Although rain battered the shutters of ${place} and although ${hero} knew the patrol passed every ten minutes, she waited until the corridor went dark before touching ${obj}.`,
+        `Although rain battered the shutters of ${place} and although ${hero} knew the patrol passed every ten minutes, they waited until the corridor went dark before touching ${obj}.`,
         `Because the floorboards creaked beneath every heel and while the watchman's lantern swung past the archway of ${place}, ${hero} stayed frozen behind the pillar.`,
         `Even though the iron gate stood only twenty paces beyond ${place}, ${hero} hesitated because every lamp along the wall remained bright until midnight.`,
       ]);
@@ -568,7 +568,7 @@ function genExtractLab(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       ] as const;
       const chosen = rng.pick(endings);
       const opener = rng.pick([
-        `Across the drowsy courtyard of ${place}, evening bells drifted lazily over warm roofs while ${hero} folded ${obj} inside a woollen scarf.`,
+        `Across the drowsy stillness of ${place}, evening bells drifted lazily over warm roofs while ${hero} folded ${obj} inside a woollen scarf.`,
         `For twenty calm minutes inside ${place}, nobody moved except the pendulum clock ticking patiently beside ${auth}'s stacked ledgers.`,
       ]);
       return {
