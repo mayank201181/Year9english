@@ -18,7 +18,7 @@ interface StageData {
 }
 
 const STAGES: readonly StageData[] = [
-  { name: "Exposition (In Media Res)", x: 46, baseY: 112, baseTension: 4, role: "Establishes stakes and hierarchy immediately." },
+  { name: "Exposition (In Medias Res)", x: 46, baseY: 112, baseTension: 4, role: "Establishes stakes and hierarchy immediately." },
   { name: "Inciting Incident", x: 124, baseY: 98, baseTension: 6, role: "Shatters uneasy calm with an irreversible trigger." },
   { name: "Rising Action", x: 244, baseY: 68, baseTension: 8, role: "Narrows exits and piles up psychological pressure." },
   { name: "Climax Peak", x: 356, baseY: 32, baseTension: 10, role: "Delivers the decisive confrontation or power shift." },
